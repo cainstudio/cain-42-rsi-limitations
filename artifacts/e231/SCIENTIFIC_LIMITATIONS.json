@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.e231.limitations.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "limitations": [
+  "E179 two generations only",
+  "E180 one generation then flat",
+  "E184/E185 overlap narrowed",
+  "E186 near-transfer only",
+  "E187 strengthening rules failed",
+  "E192 negative transfer/prune hurt",
+  "E201 depth-4 won",
+  "E202 equal-search positive in constructed domain",
+  "E200 not deployed",
+  "E188-V record-level not re-execution",
+  "external benchmarks and remote models BLOCKED"
+ ]
+}

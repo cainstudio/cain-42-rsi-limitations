@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.transcendence.limitations.v1",
+ "generated_at": "2026-11-29T18:02:05Z",
+ "register": [
+  {
+   "id": "L1",
+   "title": "Flat capability retrieval",
+   "assumed": "Every capability is a program in one flat library; a receiver must scan foreign entries to use them.",
+   "evidence": "PRS-1 H2/H3 numeric null; LEX-2 two cost hypotheses failed (foreign=3 in one replicate; own-class -3).",
+   "consequence": "Exchange pays only when complementary content exceeds the doubled probe cost.",
+   "next": "Class-indexed store keyed by recomputed behaviour, queried before probe."
+  },
+  {
+   "id": "L2",
+   "title": "Procedural diversity is not capability diversity",
+   "assumed": "Two lineages with different improvement procedures converge on the same skeletons when fed the same curriculum.",
+   "evidence": "LEX-1: skeleton Jaccard 0.57-1.00, four of six >=0.80; exchange gained 0.",
+   "consequence": "Diversity is an input to be engineered, not an output of having two procedures.",
+   "next": "Induce disjoint curricula (done in LEX-2: +5/+5)."
+  },
+  {
+   "id": "L3",
+   "title": "The operator set is declared",
+   "assumed": "The organism selects, orders, composes and prunes inside an operator set a human wrote; it does not invent an operator.",
+   "evidence": "PRS-1 limits; LEX-2 limits; SYNTH-1 constructs a table primitive from measured residuals and beats the declared improver by 0.230 on D3, but inheriting it missed its own gate by 0.0005.",
+   "consequence": "Second-level self-improvement is bounded by the declared alphabet.",
+   "next": "Let the organism extend the grammar and score the extension under the same paired protocol."
+  },
+  {
+   "id": "L4",
+   "title": "No external reviewer, no independent reproduction",
+   "assumed": "Every sealed bundle is re-verified by this project's own auditor on this host.",
+   "evidence": "0 independent reproductions across PRS-1, LEX-1, LEX-2; LOW-credibility labels on each bundle.",
+   "consequence": "Claims are record-verifiable, not externally validated.",
+   "next": "Publish the verifier + salts and commission one external re-run."
+  },
+  {
+   "id": "L5",
+   "title": "Constructed evaluation only",
+   "assumed": "All tasks are generated boolean/list transformations; no paying counterparty workload exists in these lines.",
+   "evidence": "PRS-1/LEX-1/LEX-2 limits sections; the real-workload bundles (REAL, RSP, RWM) are single-host traffic/key scans, not capability tasks.",
+   "consequence": "Capability claims do not transfer to real work by default.",
+   "next": "One customer task, one sealed run, one honest report."
+  },
+  {
+   "id": "L6",
+   "title": "Long-horizon campaigns are short",
+   "assumed": "The longest governed run in these lines is under an hour; no multi-day compounding evidence.",
+   "evidence": "state index bottleneck 'no 6/24/72h campaign'; E72/E73 labels preserved.",
+   "consequence": "Compounding over days is unproven.",
+   "next": "Resumable campaign with checkpoints and a kill switch, then a real 6h run."
+  },
+  {
+   "id": "L7",
+   "title": "Most engines are library-only",
+   "assumed": "Capabilities are registered but rarely activated in a served path.",
+   "evidence": "state index bottleneck 'capabilities registered, only a handful activated'.",
+   "consequence": "Registration is not capability.",
+   "next": "Route one engine through MCPGate on the live gateway with a measured latency budget."
+  }
+ ],
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}
