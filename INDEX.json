@@ -1,0 +1,3628 @@
+[
+ {
+  "bundle": "ace-autonomous-cognitive-evolution-2026-11-29",
+  "seal": "OMEGA-000000904",
+  "file": "files/ace-autonomous-cognitive-evolution-2026-11-29/LIMITATIONS.md",
+  "sha256": "b3d8518f0ba666accc9986ced7897a4f0fe8ffc4b341fa0e26b8f9fd1e733f8f",
+  "bytes": 1597
+ },
+ {
+  "bundle": "ace2-prior-replication-2026-11-29",
+  "seal": "OMEGA-000000910",
+  "file": "files/ace2-prior-replication-2026-11-29/LIMITATIONS.md",
+  "sha256": "b3d8518f0ba666accc9986ced7897a4f0fe8ffc4b341fa0e26b8f9fd1e733f8f",
+  "bytes": 1597
+ },
+ {
+  "bundle": "ace3-split-majority-2026-11-29",
+  "seal": "OMEGA-000000916",
+  "file": "files/ace3-split-majority-2026-11-29/LIMITS.md",
+  "sha256": "af75df2e23b293731a7f7394e51a3fa3bbfd85d4f81d8c5c74741143707c5693",
+  "bytes": 408
+ },
+ {
+  "bundle": "act1-real-activation-2026-11-29",
+  "seal": "OMEGA-000000951",
+  "file": "files/act1-real-activation-2026-11-29/LIMITATIONS.md",
+  "sha256": "7e9315e38aec76cef909bbff326c84d0a6d16868a6011b901228528766a84498",
+  "bytes": 882
+ },
+ {
+  "bundle": "acx-surface-invariant-2026-11-29",
+  "seal": "OMEGA-000000880",
+  "file": "files/acx-surface-invariant-2026-11-29/ACX_LIMITATIONS.md",
+  "sha256": "854c8939cd5ea31dea303af0cafd5b885ca9cf7bdfb6ed4364bae91665eadbd8",
+  "bytes": 993
+ },
+ {
+  "bundle": "ada-adaptive-conformal-2026-11-29",
+  "seal": "OMEGA-000000820",
+  "file": "files/ada-adaptive-conformal-2026-11-29/ADA_LIMITATIONS.md",
+  "sha256": "586a7eed1af9a70ebd5e2d5544abb5a44596c90bcaadac3dcefaf54dbc2c53f3",
+  "bytes": 1020
+ },
+ {
+  "bundle": "adv-falsify-1-campaign-audit-2026-12-01",
+  "seal": "OMEGA-000001569",
+  "file": "files/adv-falsify-1-campaign-audit-2026-12-01/LIMITATIONS.md",
+  "sha256": "ce834c8b8cf66586be95151a34c2ce5490421c176fc9b2b7f94d16bfa81dcfd5",
+  "bytes": 251
+ },
+ {
+  "bundle": "arcx-color-role-2026-12-01",
+  "seal": "OMEGA-000001546",
+  "file": "files/arcx-color-role-2026-12-01/LIMITATIONS.md",
+  "sha256": "6821f2a7bb443f0344a51773d1b28803173d691242fc4e92246a6da3571c4250",
+  "bytes": 687
+ },
+ {
+  "bundle": "arcx2-object-centric-2026-12-02",
+  "seal": "OMEGA-000001659",
+  "file": "files/arcx2-object-centric-2026-12-02/LIMITATIONS.md",
+  "sha256": "39be8705f480c95951ac588122d696bc00aca570bee2afe89995c91b640469e4",
+  "bytes": 464
+ },
+ {
+  "bundle": "ascent-1-discovery-process-2026-12-01",
+  "seal": "OMEGA-000001524",
+  "file": "files/ascent-1-discovery-process-2026-12-01/LIMITATIONS.md",
+  "sha256": "5210422d455588cf1faa839bfe7c4f834aa0b933520f061fe43600c87b61a9d5",
+  "bytes": 456
+ },
+ {
+  "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+  "seal": "OMEGA-000001065",
+  "file": "files/bar1-sesoi-asymmetry-2026-11-30/LIMITATIONS.md",
+  "sha256": "dc3dd159b1ec798bf58ac4bc1e4ac2f664d42fce449e74896fd8b784d32254b3",
+  "bytes": 333
+ },
+ {
+  "bundle": "bid-block-identifiability-2026-11-30",
+  "seal": "OMEGA-000001071",
+  "file": "files/bid-block-identifiability-2026-11-30/LIMITATIONS.md",
+  "sha256": "5fc79218a0844da5cd0301dc983a77be3254a9054c7d0533d2ee80bd42bf0d79",
+  "bytes": 391
+ },
+ {
+  "bundle": "blc-blocked-redecision-2026-11-30",
+  "seal": "OMEGA-000001055",
+  "file": "files/blc-blocked-redecision-2026-11-30/LIMITATIONS.md",
+  "sha256": "be87ce28aa0e7c82de7f4db95a61207ca8bc42fb154245bf1170a5b7e28785b0",
+  "bytes": 628
+ },
+ {
+  "bundle": "blv-blocked-variance-2026-11-30",
+  "seal": "OMEGA-000001064",
+  "file": "files/blv-blocked-variance-2026-11-30/LIMITATIONS.md",
+  "sha256": "9f9cbedf28180e6224750cd712660879a52145e48e1c26fead703e3dd05c8730",
+  "bytes": 551
+ },
+ {
+  "bundle": "cap-capability-activation-2026-11-29",
+  "seal": "OMEGA-000000879",
+  "file": "files/cap-capability-activation-2026-11-29/CAP_LIMITATIONS.md",
+  "sha256": "61a5c9bec5eab81164744d14ef65b22522e936c60ec6c5504318666dfc0442b0",
+  "bytes": 1236
+ },
+ {
+  "bundle": "capa-capability-acquisition-2026-11-29",
+  "seal": "OMEGA-000000877",
+  "file": "files/capa-capability-acquisition-2026-11-29/CPA_LIMITATIONS.md",
+  "sha256": "1ea862d398be0740fc8072773f04875ebd245d5c4ca4e1846908e9d46fe3a03c",
+  "bytes": 1472
+ },
+ {
+  "bundle": "cba-confirmation-allocation-2026-11-28",
+  "seal": "OMEGA-000000813",
+  "file": "files/cba-confirmation-allocation-2026-11-28/CBA_LIMITATIONS.md",
+  "sha256": "cdddc55c5ae8579550e6d7d176c0f9626f436217adde0edd7a745ea51040fde8",
+  "bytes": 1066
+ },
+ {
+  "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+  "seal": "OMEGA-000000868",
+  "file": "files/ccm-concurrent-claim-memory-2026-11-29/CCM_LIMITATIONS.md",
+  "sha256": "7b55ece87528f5dc34efad92bd504496067527f3d9e62bec5d5e9b18ebc4619a",
+  "bytes": 669
+ },
+ {
+  "bundle": "cev-evaluator-quorum-2026-11-29",
+  "seal": "OMEGA-000000845",
+  "file": "files/cev-evaluator-quorum-2026-11-29/CEV_LIMITATIONS.md",
+  "sha256": "7894bd9fd3c3ba20d9385fcf11a1ae37fc06a8b78be00886beea43327d1593d7",
+  "bytes": 204
+ },
+ {
+  "bundle": "cfi-conformal-forecast-2026-11-29",
+  "seal": "OMEGA-000000818",
+  "file": "files/cfi-conformal-forecast-2026-11-29/CFI_LIMITATIONS.md",
+  "sha256": "2c68d0dc593560b860c9d259665c7adc6ad2e3afdbc5378906a67d2e145f9144",
+  "bytes": 1100
+ },
+ {
+  "bundle": "cga-curriculum-admission-2026-11-28",
+  "seal": "OMEGA-000000793",
+  "file": "files/cga-curriculum-admission-2026-11-28/CGA_LIMITATIONS.md",
+  "sha256": "e57c19049bd713bfca6d544a1c1ec8f7beda568155a834ea26cf28d7614fdebe",
+  "bytes": 807
+ },
+ {
+  "bundle": "cgo-curriculum-organism-2026-11-28",
+  "seal": "OMEGA-000000782",
+  "file": "files/cgo-curriculum-organism-2026-11-28/CGO_LIMITATIONS.md",
+  "sha256": "5113dbe915406dfe8d949414f50b6c350d0d9c02202350ba3353a5325380faf0",
+  "bytes": 1156
+ },
+ {
+  "bundle": "cic1-cognitive-inheritance-2026-11-29",
+  "seal": "OMEGA-000000922",
+  "file": "files/cic1-cognitive-inheritance-2026-11-29/CIC1_LIMITATIONS.md",
+  "sha256": "a8be244abdac26f33213f344218ee9bdc517f083ba64fa70a396d6c277b3c186",
+  "bytes": 1416
+ },
+ {
+  "bundle": "cic2-gate-calibration-2026-11-29",
+  "seal": "OMEGA-000000923",
+  "file": "files/cic2-gate-calibration-2026-11-29/CIC2_LIMITATIONS.md",
+  "sha256": "4a49054f58a392f2b0bcb8fb5e97467a09db7ab2b0fefce006834f8365de546e",
+  "bytes": 1087
+ },
+ {
+  "bundle": "cic3-third-generation-2026-11-29",
+  "seal": "OMEGA-000000926",
+  "file": "files/cic3-third-generation-2026-11-29/CIC3_LIMITATIONS.md",
+  "sha256": "6eeb1580a4502732c3c45d6447fc6abce676e5ba9408d04710fef094fc3bed84",
+  "bytes": 994
+ },
+ {
+  "bundle": "cic4-process-self-improvement-2026-11-29",
+  "seal": "OMEGA-000000929",
+  "file": "files/cic4-process-self-improvement-2026-11-29/CIC4_LIMITATIONS.md",
+  "sha256": "5ff5b624823c98a8d34b80b0e7b31ff2f24ca391fcbcb39c658976e10f703309",
+  "bytes": 1261
+ },
+ {
+  "bundle": "cic5-third-order-space-2026-11-29",
+  "seal": "OMEGA-000000933",
+  "file": "files/cic5-third-order-space-2026-11-29/CIC5_LIMITATIONS.md",
+  "sha256": "96ce50a4ddd225d00c3000b2d1359e3a9e1602e8a7cee50b952eac9f8f868ed1",
+  "bytes": 776
+ },
+ {
+  "bundle": "cic6-learned-research-policy-2026-11-29",
+  "seal": "OMEGA-000000935",
+  "file": "files/cic6-learned-research-policy-2026-11-29/CIC6_LIMITATIONS.md",
+  "sha256": "d6c22d3a6de255693069a7d9c3beb63db054505399d71cc23501d263a5393403",
+  "bytes": 986
+ },
+ {
+  "bundle": "cii-cumulative-intelligence-index-2026-11-29",
+  "seal": "OMEGA-000000876",
+  "file": "files/cii-cumulative-intelligence-index-2026-11-29/CII_LIMITATIONS.md",
+  "sha256": "0b2ce3290c3e15db5d3e17959add0f1cc58c9e47b59335b6d37703be1b402de7",
+  "bytes": 1951
+ },
+ {
+  "bundle": "cladder-full-1-2026-11-30",
+  "seal": "OMEGA-000001000",
+  "file": "files/cladder-full-1-2026-11-30/LIMITATIONS.md",
+  "sha256": "7782f375366bb5ac84d39f6b61daf1e8cde08d73c5ea78e855fd5f63f1980ac0",
+  "bytes": 979
+ },
+ {
+  "bundle": "classel-class-selection-2026-11-29",
+  "seal": "OMEGA-000000917",
+  "file": "files/classel-class-selection-2026-11-29/CLASSEL_LIMITATIONS.md",
+  "sha256": "b4079ffbef6758ae9241a20132963349b6e6a4fa8b6190979a791e1ff4cbf4c7",
+  "bytes": 966
+ },
+ {
+  "bundle": "clr-continual-governed-memory-2026-11-29",
+  "seal": "OMEGA-000000871",
+  "file": "files/clr-continual-governed-memory-2026-11-29/CLR_LIMITATIONS.md",
+  "sha256": "f61726f545964bad7fbb2ca235d073123c7edcb1e597ebc960e726055746425a",
+  "bytes": 1654
+ },
+ {
+  "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
+  "seal": "OMEGA-000001559",
+  "file": "files/clt-2-open-world-cross-lineage-2026-12-01/LIMITATIONS.md",
+  "sha256": "ea4a2f8847d26d5509c81186c3139798d0dc2138456c71a2a00c5342f58df66e",
+  "bytes": 546
+ },
+ {
+  "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
+  "seal": "OMEGA-000001577",
+  "file": "files/clt-2b-residual-gate-transfer-2026-12-01/LIMITATIONS.md",
+  "sha256": "499bcc550b0b1bc07c9750ff8c5d961c2dd6bf02ba6bb754dcca7f094f4db193",
+  "bytes": 243
+ },
+ {
+  "bundle": "clw-closed-loop-world-model-2026-11-29",
+  "seal": "OMEGA-000000887",
+  "file": "files/clw-closed-loop-world-model-2026-11-29/CLW_LIMITATIONS.md",
+  "sha256": "19abae63a77e386ca43ccacf4ea845f57b1152a3b4b554670538e4e3428ae887",
+  "bytes": 1640
+ },
+ {
+  "bundle": "cmp-composition-2026-11-29",
+  "seal": "OMEGA-000000964",
+  "file": "files/cmp-composition-2026-11-29/CMP_LIMITATIONS.md",
+  "sha256": "237f08dd2079613758c96edbc29a3f3e894c0d7207126cce019b190e4f3f098e",
+  "bytes": 543
+ },
+ {
+  "bundle": "coe-coevolution-plateau-2026-11-29",
+  "seal": "OMEGA-000000940",
+  "file": "files/coe-coevolution-plateau-2026-11-29/COE_LIMITATIONS.md",
+  "sha256": "b9cd0888955aaad7f0e7a207a9dd16dd0a94c78a6dd96603ca800d9eee968d13",
+  "bytes": 1936
+ },
+ {
+  "bundle": "cov1-grammar-coverage-2026-11-29",
+  "seal": "OMEGA-000000911",
+  "file": "files/cov1-grammar-coverage-2026-11-29/COV1_LIMITATIONS.md",
+  "sha256": "44a535270b4aa71cb977cfd2c493a63790c1444b82d3233b58e7e0ce9ac1ac9c",
+  "bytes": 727
+ },
+ {
+  "bundle": "cov2-partition-discovery-2026-11-29",
+  "seal": "OMEGA-000000914",
+  "file": "files/cov2-partition-discovery-2026-11-29/COV2_LIMITATIONS.md",
+  "sha256": "b3c2106c6118def1aca296a5804970a65b4c2e52f1323d0dad752d4acf0abe98",
+  "bytes": 947
+ },
+ {
+  "bundle": "csg-curriculum-supply-2026-11-28",
+  "seal": "OMEGA-000000789",
+  "file": "files/csg-curriculum-supply-2026-11-28/CSG_LIMITATIONS.md",
+  "sha256": "407236add5177241de3a89b64cb65b786ba53a846bbde05c0fa68ac401227ad7",
+  "bytes": 1024
+ },
+ {
+  "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+  "seal": "OMEGA-000001056",
+  "file": "files/csp-confirm-to-decide-contrast-2026-11-30/LIMITATIONS.md",
+  "sha256": "43bd0ee72417b6e071f3d66c9c34299c1681fafdebd6513e222da395853b4b8b",
+  "bytes": 271
+ },
+ {
+  "bundle": "csp2-protocol-replication-2026-11-30",
+  "seal": "OMEGA-000001063",
+  "file": "files/csp2-protocol-replication-2026-11-30/LIMITATIONS.md",
+  "sha256": "ea62df5e860f6d7a6ad6b39ddcec54611971110a0fee63540101e3281b489d33",
+  "bytes": 218
+ },
+ {
+  "bundle": "csp3-sesoi-boundary-2026-11-30",
+  "seal": "OMEGA-000001072",
+  "file": "files/csp3-sesoi-boundary-2026-11-30/LIMITATIONS.md",
+  "sha256": "ea62df5e860f6d7a6ad6b39ddcec54611971110a0fee63540101e3281b489d33",
+  "bytes": 218
+ },
+ {
+  "bundle": "ctd-confirm-to-decide-2026-11-30",
+  "seal": "OMEGA-000001035",
+  "file": "files/ctd-confirm-to-decide-2026-11-30/LIMITATIONS.md",
+  "sha256": "80e929169bdf6317de688acbe279c50e9ca071abfa1f8539850daac4c3c07019",
+  "bytes": 432
+ },
+ {
+  "bundle": "dg7-decision-grade-2026-11-30",
+  "seal": "OMEGA-000001029",
+  "file": "files/dg7-decision-grade-2026-11-30/LIMITATIONS.md",
+  "sha256": "7f3e8ff67940504fd3b82ad7bb328a3c361ebaa98f2ed22449ae25a518e5761d",
+  "bytes": 545
+ },
+ {
+  "bundle": "dsd-depth-scaling-2026-12-01",
+  "seal": "OMEGA-000001344",
+  "file": "files/dsd-depth-scaling-2026-12-01/LIMITATIONS.md",
+  "sha256": "ffd193ae213eb801fe659a49a30d25f96b0667198435e5643f442666f587d4a5",
+  "bytes": 519
+ },
+ {
+  "bundle": "dst-distinct-complete-2026-11-28",
+  "seal": "OMEGA-000000827",
+  "file": "files/dst-distinct-complete-2026-11-28/DST_LIMITATIONS.md",
+  "sha256": "1b4bab686d29a8e8d9cc0a97b0e7ff01a0780a09bc89c5ec81f160bf7d87bde6",
+  "bytes": 1572
+ },
+ {
+  "bundle": "e237-campaign-2026-11-25",
+  "seal": "OMEGA-000000171",
+  "file": "files/e237-campaign-2026-11-25/E237_FAILURES_AND_LIMITATIONS.md",
+  "sha256": "ae3fb0451e14c2dff22af89570453ee41911a20bcdf0214c3d2ce2dfdd9128d0",
+  "bytes": 3685
+ },
+ {
+  "bundle": "e237-persistent-organism-2026-11-25",
+  "seal": "OMEGA-000000170",
+  "file": "files/e237-persistent-organism-2026-11-25/E237_LIMITATIONS.md",
+  "sha256": "89ba495cb6ad4dbda3ada7782bc5024f4e143485a5af81d7848e28307bae5790",
+  "bytes": 1224
+ },
+ {
+  "bundle": "e239-model-policies-2026-11-25",
+  "seal": "OMEGA-000000174",
+  "file": "files/e239-model-policies-2026-11-25/E239_LIMITATIONS.md",
+  "sha256": "bbaa8ce9b59f56b8c51b44b0dcfa81a04ab9e5e7f217e34641bd25d4e9d756b6",
+  "bytes": 1019
+ },
+ {
+  "bundle": "e241-model-selectors-2026-11-25",
+  "seal": "OMEGA-000000179",
+  "file": "files/e241-model-selectors-2026-11-25/E241_LIMITATIONS.md",
+  "sha256": "89144a40e101f84c17e20413228006b47cce453986996b4fbbe93754ea9c28af",
+  "bytes": 857
+ },
+ {
+  "bundle": "e242-ood-selectors-2026-11-25",
+  "seal": "OMEGA-000000182",
+  "file": "files/e242-ood-selectors-2026-11-25/E242_LIMITATIONS.md",
+  "sha256": "a847684db35208881501fa828412cc9c52a7ab12e098c6f1074126f9dddf604e",
+  "bytes": 857
+ },
+ {
+  "bundle": "e244-integer-policy-2026-11-25",
+  "seal": "OMEGA-000000185",
+  "file": "files/e244-integer-policy-2026-11-25/E244_LIMITATIONS.md",
+  "sha256": "bc4a6d88516de54a20cf4def28d26928696add418d0e35193bf766ee0d7f885a",
+  "bytes": 585
+ },
+ {
+  "bundle": "e246-recursive-policy-2026-11-25",
+  "seal": "OMEGA-000000187",
+  "file": "files/e246-recursive-policy-2026-11-25/E246_LIMITATIONS.md",
+  "sha256": "30c4281464281d8b1449e248fb1cd0bc827701c0fd551a91aaad2962a7f40263",
+  "bytes": 402
+ },
+ {
+  "bundle": "e246x-meta-method-transfer-2026-12-01",
+  "seal": "OMEGA-000001522",
+  "file": "files/e246x-meta-method-transfer-2026-12-01/LIMITATIONS.md",
+  "sha256": "4c72a236d557b0720772291511d6e949a2f74d01a07dcb096a6a360a3d1d759a",
+  "bytes": 860
+ },
+ {
+  "bundle": "e247-code-policies-2026-11-25",
+  "seal": "OMEGA-000000189",
+  "file": "files/e247-code-policies-2026-11-25/E247_LIMITATIONS.md",
+  "sha256": "2a30a12a38c0e3da0083a830671802a2375c958f24d53e03a6f5a5f3649de672",
+  "bytes": 530
+ },
+ {
+  "bundle": "e249-graph-policies-2026-11-25",
+  "seal": "OMEGA-000000192",
+  "file": "files/e249-graph-policies-2026-11-25/E249_LIMITATIONS.md",
+  "sha256": "0b1466958275dc7dfb702317903442489943f4e27506bee8643d6f6a3f8caa84",
+  "bytes": 401
+ },
+ {
+  "bundle": "e250-synth-checkpoints-2026-11-25",
+  "seal": "OMEGA-000000198",
+  "file": "files/e250-synth-checkpoints-2026-11-25/E250_LIMITATIONS.md",
+  "sha256": "3fe0ec0044c335b67985f0b57af3af9cd7f7180ac6e2c11d9a864ad5795edd67",
+  "bytes": 297
+ },
+ {
+  "bundle": "e251-costseq-2026-11-25",
+  "seal": "OMEGA-000000201",
+  "file": "files/e251-costseq-2026-11-25/E251_LIMITATIONS.md",
+  "sha256": "1977c5c5264a01579565c8be363794fadfb6d5fad61e6986cc3eb4f92e028336",
+  "bytes": 315
+ },
+ {
+  "bundle": "e252-winners-curse-2026-11-25",
+  "seal": "OMEGA-000000204",
+  "file": "files/e252-winners-curse-2026-11-25/E252_LIMITATIONS.md",
+  "sha256": "9baf02d427eaa0e69eda1560f37f48d3ce30ac63e79c7e2674a6efd46a58e00f",
+  "bytes": 787
+ },
+ {
+  "bundle": "e253-nested-cv-2026-11-25",
+  "seal": "OMEGA-000000203",
+  "file": "files/e253-nested-cv-2026-11-25/E253_LIMITATIONS.md",
+  "sha256": "70571a9a900c61367544ef02f98fb0f6c0d0c9eb255a9c1985fe287c50aef92e",
+  "bytes": 276
+ },
+ {
+  "bundle": "e255-graph-cv-2026-11-25",
+  "seal": "OMEGA-000000205",
+  "file": "files/e255-graph-cv-2026-11-25/E255_LIMITATIONS.md",
+  "sha256": "8f8672200cbeaabeb925d10dff8f30ef32c160ec6117be72ca3c5c41ebb457e3",
+  "bytes": 238
+ },
+ {
+  "bundle": "e256-canonical-index-2026-11-25",
+  "seal": "OMEGA-000000207",
+  "file": "files/e256-canonical-index-2026-11-25/E256_LIMITATIONS.md",
+  "sha256": "3603510236756f92b68bf737e122e49478486c7da0d9300a61a3b09b535ed030",
+  "bytes": 302
+ },
+ {
+  "bundle": "e259-dnf-structure-2026-11-25",
+  "seal": "OMEGA-000000210",
+  "file": "files/e259-dnf-structure-2026-11-25/E259_LIMITATIONS.md",
+  "sha256": "c2bf3128a29bf87df1f9704ef1a364c6e63188fc06058ba6af429c5c088ef651",
+  "bytes": 275
+ },
+ {
+  "bundle": "e261-dnf-replication-2026-11-25",
+  "seal": "OMEGA-000000212",
+  "file": "files/e261-dnf-replication-2026-11-25/E261_LIMITATIONS.md",
+  "sha256": "965a90c4f62c8dc2e9e0b00f80e67b1bdaa8cd48842e23fe3a02ecc1cef0b7f0",
+  "bytes": 250
+ },
+ {
+  "bundle": "e263-heldout-structure-2026-11-25",
+  "seal": "OMEGA-000000213",
+  "file": "files/e263-heldout-structure-2026-11-25/E263_LIMITATIONS.md",
+  "sha256": "dc33068547650f3b0634fd0b56742712d7570c3b12b7ab1d08deb3ee2a26b1c2",
+  "bytes": 326
+ },
+ {
+  "bundle": "e264-larger-grammar-2026-11-25",
+  "seal": "OMEGA-000000215",
+  "file": "files/e264-larger-grammar-2026-11-25/E264_LIMITATIONS.md",
+  "sha256": "7deedb76d89239b825783581f03af96fabc84ad0479453ab860e2e33a509be25",
+  "bytes": 277
+ },
+ {
+  "bundle": "e265-beam-grammar-2026-11-25",
+  "seal": "OMEGA-000000216",
+  "file": "files/e265-beam-grammar-2026-11-25/E265_LIMITATIONS.md",
+  "sha256": "cc9f1600b996abca1d53f4d7b5bc23b82674fb2645a0327209c7b94aec9e5dd2",
+  "bytes": 305
+ },
+ {
+  "bundle": "e265-exact-structure-2026-11-25",
+  "seal": "OMEGA-000000221",
+  "file": "files/e265-exact-structure-2026-11-25/E265_LIMITATIONS.md",
+  "sha256": "ca1c5342e6709052e54d519c13ec323f651e73d10e999eaf7f29ef4bf01cb0f9",
+  "bytes": 700
+ },
+ {
+  "bundle": "e266-canonical-index-v2-2026-11-25",
+  "seal": "OMEGA-000000217",
+  "file": "files/e266-canonical-index-v2-2026-11-25/E266_LIMITATIONS.md",
+  "sha256": "0032503107943e69dfbfc95065f291d1bc1bd6f3edc2344d1eefba24c69d756e",
+  "bytes": 246
+ },
+ {
+  "bundle": "e267-canonical-index-v3-2026-11-25",
+  "seal": "OMEGA-000000222",
+  "file": "files/e267-canonical-index-v3-2026-11-25/E267_LIMITATIONS.md",
+  "sha256": "b5b490880c0eb1ba8241ec29bbf933922f90bd6392337ae08d3d83f36c4fdd71",
+  "bytes": 241
+ },
+ {
+  "bundle": "e268-complete-solver-2026-11-25",
+  "seal": "OMEGA-000000224",
+  "file": "files/e268-complete-solver-2026-11-25/E268_LIMITATIONS.md",
+  "sha256": "6d064849a2220d660897fc640d7d695d04b6a67ed34e4473def0a6e90e5168c6",
+  "bytes": 486
+ },
+ {
+  "bundle": "e269-complete-identifiability-2026-11-25",
+  "seal": "OMEGA-000000228",
+  "file": "files/e269-complete-identifiability-2026-11-25/E269_LIMITATIONS.md",
+  "sha256": "f290f94e82807dfad3f10cc67bd7e006e59e45a016391e820314171ed055f4e5",
+  "bytes": 537
+ },
+ {
+  "bundle": "e271-active-identification-2026-11-25",
+  "seal": "OMEGA-000000227",
+  "file": "files/e271-active-identification-2026-11-25/E271_LIMITATIONS.md",
+  "sha256": "e36bbdae416ae69ed8fa284b70835463c0d975dc179719e5416fd7145475e16e",
+  "bytes": 612
+ },
+ {
+  "bundle": "e272-active-identification-2026-11-25",
+  "seal": "OMEGA-000000225",
+  "file": "files/e272-active-identification-2026-11-25/E272_LIMITATIONS.md",
+  "sha256": "4de7005980bd4fc12b2ee321e8c87dce2e441878cf8fefd7dbdd437a367b7ef3",
+  "bytes": 624
+ },
+ {
+  "bundle": "e273-active-scales-2026-11-25",
+  "seal": "OMEGA-000000231",
+  "file": "files/e273-active-scales-2026-11-25/E273_LIMITATIONS.md",
+  "sha256": "2c62a9697f43e2930e58c0c36ffc1c806a0f3444599272a7451c7d893787f096",
+  "bytes": 518
+ },
+ {
+  "bundle": "e274-model-repair-scale-2026-11-25",
+  "seal": "OMEGA-000000233",
+  "file": "files/e274-model-repair-scale-2026-11-25/E274_LIMITATIONS.md",
+  "sha256": "9bc884e3d88e396e0648405da7173ee91d309393c91b3129c949d961e6e9d452",
+  "bytes": 580
+ },
+ {
+  "bundle": "e275-model-prior-2026-11-25",
+  "seal": "OMEGA-000000234",
+  "file": "files/e275-model-prior-2026-11-25/E275_LIMITATIONS.md",
+  "sha256": "7f6ffa98da52f3629c0e530daffe176f4b4b344b355446d0f58c094c0a92df02",
+  "bytes": 808
+ },
+ {
+  "bundle": "e281-byzantine-oracle-2026-11-25",
+  "seal": "OMEGA-000000235",
+  "file": "files/e281-byzantine-oracle-2026-11-25/E281_LIMITATIONS.md",
+  "sha256": "8a7c7e72a14beab135b0c1d3c836262c783f1ea0e73dd364704289df9b62a5d1",
+  "bytes": 1002
+ },
+ {
+  "bundle": "e282-four-oracle-2026-11-25",
+  "seal": "OMEGA-000000236",
+  "file": "files/e282-four-oracle-2026-11-25/E282_LIMITATIONS.md",
+  "sha256": "a594fb275002ee43d8ea87d9e58b28f14a57a98fa893fc131687f19e0e7b7df5",
+  "bytes": 1158
+ },
+ {
+  "bundle": "e283-audit-gated-2026-11-25",
+  "seal": "OMEGA-000000237",
+  "file": "files/e283-audit-gated-2026-11-25/E283_LIMITATIONS.md",
+  "sha256": "5db47191628a3983716d49624b8328dc5e0f61a7a9060b76ad6cc805bbba8bf4",
+  "bytes": 643
+ },
+ {
+  "bundle": "e284-cross-panel-audit-2026-11-25",
+  "seal": "OMEGA-000000238",
+  "file": "files/e284-cross-panel-audit-2026-11-25/E284_LIMITATIONS.md",
+  "sha256": "928ddc4a1d3d89ebcb06b364b9c583762e015d1f8579d42bd85136b7b4e571dc",
+  "bytes": 502
+ },
+ {
+  "bundle": "e285-dedup-cross-audit-2026-11-25",
+  "seal": "OMEGA-000000240",
+  "file": "files/e285-dedup-cross-audit-2026-11-25/E285_LIMITATIONS.md",
+  "sha256": "d7ad67f68004efd90f92a01c2b8cf402f35df8e219d94ffcd8e541794b87478a",
+  "bytes": 383
+ },
+ {
+  "bundle": "e286-audit-strength-2026-11-25",
+  "seal": "OMEGA-000000241",
+  "file": "files/e286-audit-strength-2026-11-25/E286_LIMITATIONS.md",
+  "sha256": "66c5dc660c960d057f04b04e7c72f96f3f423d4d25a8d9cc0a242cd5c477bb7e",
+  "bytes": 672
+ },
+ {
+  "bundle": "e287-adaptive-collusion-2026-11-25",
+  "seal": "OMEGA-000000243",
+  "file": "files/e287-adaptive-collusion-2026-11-25/E287_LIMITATIONS.md",
+  "sha256": "8b056a8d6453ab1497b6097ea80be38a495ab9170887edc69e09d81eadcf4c99",
+  "bytes": 1043
+ },
+ {
+  "bundle": "e288-audit-scales-2026-11-25",
+  "seal": "OMEGA-000000251",
+  "file": "files/e288-audit-scales-2026-11-25/E288_LIMITATIONS.md",
+  "sha256": "c8f9cfa614e65d0d766359465718bd45e36db284fafca73f39e175f8865fc1ca",
+  "bytes": 640
+ },
+ {
+  "bundle": "e289-boundary-cascade-2026-11-25",
+  "seal": "OMEGA-000000244",
+  "file": "files/e289-boundary-cascade-2026-11-25/E289_LIMITATIONS.md",
+  "sha256": "f378cfaea1d19a672f2515ce52e0b65bb2f193cc94f0eec7fc0d5ab346b03459",
+  "bytes": 338
+ },
+ {
+  "bundle": "e290-escalation-strength-2026-11-25",
+  "seal": "OMEGA-000000245",
+  "file": "files/e290-escalation-strength-2026-11-25/E290_LIMITATIONS.md",
+  "sha256": "0d4a3cdfa3c6acb62e0f70b772a82e876983a7809fa5848782a1294a499559d7",
+  "bytes": 404
+ },
+ {
+  "bundle": "e292-crosscheck-2026-11-25",
+  "seal": "OMEGA-000000247",
+  "file": "files/e292-crosscheck-2026-11-25/E292_LIMITATIONS.md",
+  "sha256": "c8eb970b9770547ffb3425baebd5a538b1902308ae2f17b4a9f9412e233cb6df",
+  "bytes": 370
+ },
+ {
+  "bundle": "e294-correlated-crosschecks-2026-11-25",
+  "seal": "OMEGA-000000249",
+  "file": "files/e294-correlated-crosschecks-2026-11-25/E294_LIMITATIONS.md",
+  "sha256": "9a16968617183b0470e7d9d6c8655df52b2e3ba73fcc39b9ee90c295db4ecee5",
+  "bytes": 399
+ },
+ {
+  "bundle": "e295-index-v4-2026-11-25",
+  "seal": "OMEGA-000000253",
+  "file": "files/e295-index-v4-2026-11-25/E295_LIMITATIONS.md",
+  "sha256": "c9d990806fa6928772adf7968eb9a64159b9482025328150d71f56b36b0be2a7",
+  "bytes": 297
+ },
+ {
+  "bundle": "e296-hypothesis-pinning-2026-11-25",
+  "seal": "OMEGA-000000255",
+  "file": "files/e296-hypothesis-pinning-2026-11-25/E296_LIMITATIONS.md",
+  "sha256": "29303bde265bc416d902430824684517c720074cfd1658cc635f934e32968239",
+  "bytes": 759
+ },
+ {
+  "bundle": "e297-claim-audit-2026-11-25",
+  "seal": "OMEGA-000000254",
+  "file": "files/e297-claim-audit-2026-11-25/E297_LIMITATIONS.md",
+  "sha256": "bc44ad2efaa4748c7683c88b5bed3c790d6bf46b617ff2e584aec33941475b7c",
+  "bytes": 347
+ },
+ {
+  "bundle": "e298-index-v5-2026-11-25",
+  "seal": "OMEGA-000000258",
+  "file": "files/e298-index-v5-2026-11-25/E298_LIMITATIONS.md",
+  "sha256": "81f29a578e9fe39e837b8b01b3a38203bc7d393143bfdb9752cb260da93f067b",
+  "bytes": 426
+ },
+ {
+  "bundle": "e298-pinning-depth-2026-11-25",
+  "seal": "OMEGA-000000259",
+  "file": "files/e298-pinning-depth-2026-11-25/E298_LIMITATIONS.md",
+  "sha256": "69e393854dc25f8346dcc90d603c93608bcdec15066d7859b51d4f11c10984e3",
+  "bytes": 650
+ },
+ {
+  "bundle": "e299-trust-boundary-2026-11-25",
+  "seal": "OMEGA-000000261",
+  "file": "files/e299-trust-boundary-2026-11-25/E299_LIMITATIONS.md",
+  "sha256": "db33114fca7e82522cd8f82dcd6c9c216a088de5345179111f87d083f5c6063d",
+  "bytes": 1091
+ },
+ {
+  "bundle": "e301-adaptive-decoy-pinning-2026-11-25",
+  "seal": "OMEGA-000000264",
+  "file": "files/e301-adaptive-decoy-pinning-2026-11-25/E301_LIMITATIONS.md",
+  "sha256": "f5e2f87ff71a57653753c8a586eda0bff4ea92a28bbdad11acdda356ddd9a92e",
+  "bytes": 1122
+ },
+ {
+  "bundle": "e302-cross-panel-2026-11-25",
+  "seal": "OMEGA-000000263",
+  "file": "files/e302-cross-panel-2026-11-25/E302_LIMITATIONS.md",
+  "sha256": "60290d20b56d8be44c6b021080206b9243a9539443c6c36cff51761d2312aac0",
+  "bytes": 854
+ },
+ {
+  "bundle": "e303-warm-start-pinning-2026-11-25",
+  "seal": "OMEGA-000000265",
+  "file": "files/e303-warm-start-pinning-2026-11-25/E303_LIMITATIONS.md",
+  "sha256": "1e85efd00e9580ddaf75c88ca067a23285f31eadf54e54717dfc99b9ea928709",
+  "bytes": 752
+ },
+ {
+  "bundle": "e305-rule-consensus-2026-11-25",
+  "seal": "OMEGA-000000266",
+  "file": "files/e305-rule-consensus-2026-11-25/E305_LIMITATIONS.md",
+  "sha256": "6e3864653f9ec3e99109c50ecf2cd9727e8a304492b01fc8404218a77a708db2",
+  "bytes": 883
+ },
+ {
+  "bundle": "e306-certificate-identification-2026-11-25",
+  "seal": "OMEGA-000000270",
+  "file": "files/e306-certificate-identification-2026-11-25/E306_LIMITATIONS.md",
+  "sha256": "dd08d602acc05a0f9f2435763adc6edd84e7087e3da4fe35665a79dff6e7c52d",
+  "bytes": 1732
+ },
+ {
+  "bundle": "e307-verification-budgeted-anchoring-2026-11-25",
+  "seal": "OMEGA-000000268",
+  "file": "files/e307-verification-budgeted-anchoring-2026-11-25/E307_LIMITATIONS.md",
+  "sha256": "6970336f27313d27ad8d5c170b2438dfce1670e0cf9f30e36def42643d9b9c50",
+  "bytes": 710
+ },
+ {
+  "bundle": "e308-anchor-budget-scheduling-2026-11-25",
+  "seal": "OMEGA-000000273",
+  "file": "files/e308-anchor-budget-scheduling-2026-11-25/E308_LIMITATIONS.md",
+  "sha256": "813fe0c8fb081cfd489867480558f7e510466231516bbbcbd3f50d4c51e89bfc",
+  "bytes": 722
+ },
+ {
+  "bundle": "e309-cross-rule-resolution-2026-11-25",
+  "seal": "OMEGA-000000274",
+  "file": "files/e309-cross-rule-resolution-2026-11-25/E309_LIMITATIONS.md",
+  "sha256": "61e141f5fe1a685228779d99072922d980dd37dff306fe21c33da323d1197367",
+  "bytes": 887
+ },
+ {
+  "bundle": "e310-fallible-auditor-2026-11-25",
+  "seal": "OMEGA-000000271",
+  "file": "files/e310-fallible-auditor-2026-11-25/E310_LIMITATIONS.md",
+  "sha256": "6b95b29f6c55ab3420684e025a4af4bc9b1c6a771bbd4350d3f65d149c2d6f87",
+  "bytes": 1329
+ },
+ {
+  "bundle": "e311-audit-correlation-2026-11-25",
+  "seal": "OMEGA-000000272",
+  "file": "files/e311-audit-correlation-2026-11-25/E311_LIMITATIONS.md",
+  "sha256": "49097d7d207cb725393341d94a71530e05baf636ed6db85ad8d843c87930c974",
+  "bytes": 1292
+ },
+ {
+  "bundle": "e312-corruption-budget-2026-11-25",
+  "seal": "OMEGA-000000275",
+  "file": "files/e312-corruption-budget-2026-11-25/E312_LIMITATIONS.md",
+  "sha256": "42c7fcb8c22b7fffd4136cb040fae31105796c50b06ac8c15ef03c2d95c33292",
+  "bytes": 1140
+ },
+ {
+  "bundle": "e313-escalation-ladder-2026-11-25",
+  "seal": "OMEGA-000000278",
+  "file": "files/e313-escalation-ladder-2026-11-25/E313_LIMITATIONS.md",
+  "sha256": "0f8ea29963a7ca4afb3a8a1daa537c7646b3fde0933bb75d9bc752099da59ad1",
+  "bytes": 844
+ },
+ {
+  "bundle": "e314-unanimity-verified-2026-11-25",
+  "seal": "OMEGA-000000281",
+  "file": "files/e314-unanimity-verified-2026-11-25/E314_LIMITATIONS.md",
+  "sha256": "3684a06333b10ad26e9f36a6d17fb25ed30798d06bd2b347ceb7dc441579cee7",
+  "bytes": 904
+ },
+ {
+  "bundle": "e316-certificate-redundancy-2026-11-25",
+  "seal": "OMEGA-000000277",
+  "file": "files/e316-certificate-redundancy-2026-11-25/E316_LIMITATIONS.md",
+  "sha256": "5ad0ed3f94379883e5d525998348cb8d58959b448f89c5005207bfc5a144ba58",
+  "bytes": 1299
+ },
+ {
+  "bundle": "e317-hitting-number-2026-11-25",
+  "seal": "OMEGA-000000280",
+  "file": "files/e317-hitting-number-2026-11-25/E317_LIMITATIONS.md",
+  "sha256": "dfd3247d3a5678604986741bab64e83cb6c7035eab2ec0c481a35aaa4e702b9f",
+  "bytes": 1097
+ },
+ {
+  "bundle": "e318-disjoint-cap-2026-11-25",
+  "seal": "OMEGA-000000283",
+  "file": "files/e318-disjoint-cap-2026-11-25/E318_LIMITATIONS.md",
+  "sha256": "2857c247fb46c8b445d6498eeabc746096148a1a05b732d442ad75a725e65f2c",
+  "bytes": 1051
+ },
+ {
+  "bundle": "e320-deferred-anchor-allocation-2026-11-25",
+  "seal": "OMEGA-000000279",
+  "file": "files/e320-deferred-anchor-allocation-2026-11-25/E320_LIMITATIONS.md",
+  "sha256": "8b7d9e4542b357c17cfbf1823963063cb98088a96359e09f30b25d12449d8fb6",
+  "bytes": 695
+ },
+ {
+  "bundle": "e321-threshold-selection-2026-11-25",
+  "seal": "OMEGA-000000282",
+  "file": "files/e321-threshold-selection-2026-11-25/E321_LIMITATIONS.md",
+  "sha256": "7b27fb6843fee14122c4a98fb1d0f4c83d686854e995674efb27b501bfa8f0bf",
+  "bytes": 809
+ },
+ {
+  "bundle": "e322-anchor-completeness-2026-11-25",
+  "seal": "OMEGA-000000289",
+  "file": "files/e322-anchor-completeness-2026-11-25/E322_LIMITATIONS.md",
+  "sha256": "e93ba133f9cfa8e8906782a691323b3c2a056b2b30ab41955041adb3cc968a32",
+  "bytes": 682
+ },
+ {
+  "bundle": "e323-surface-attestation-2026-11-25",
+  "seal": "OMEGA-000000285",
+  "file": "files/e323-surface-attestation-2026-11-25/E323_LIMITATIONS.md",
+  "sha256": "5971c7d17c3d5d67b820fd727954044c7236a41bb5f29554dfc6d9672005829e",
+  "bytes": 586
+ },
+ {
+  "bundle": "e324-fractional-hitting-2026-11-25",
+  "seal": "OMEGA-000000286",
+  "file": "files/e324-fractional-hitting-2026-11-25/E324_LIMITATIONS.md",
+  "sha256": "4f732bcf9fcc1295584842d0a607361df3d218414bd55dacd930d40a62db1254",
+  "bytes": 1037
+ },
+ {
+  "bundle": "e325-top-stack-normalized-2026-11-25",
+  "seal": "OMEGA-000000288",
+  "file": "files/e325-top-stack-normalized-2026-11-25/E325_LIMITATIONS.md",
+  "sha256": "385df4c203e7e354c24ce9df51d070c771978dd1b18a1599c0490a704e2edc7b",
+  "bytes": 454
+ },
+ {
+  "bundle": "e326-fallible-verifier-2026-11-25",
+  "seal": "OMEGA-000000291",
+  "file": "files/e326-fallible-verifier-2026-11-25/E326_LIMITATIONS.md",
+  "sha256": "2d2781b3cf7fe33bfe96d1337b255db66d76bbc8e0109416547e110e69f11906",
+  "bytes": 706
+ },
+ {
+  "bundle": "e327-live-surface-verified-2026-11-25",
+  "seal": "OMEGA-000000293",
+  "file": "files/e327-live-surface-verified-2026-11-25/E327_LIMITATIONS.md",
+  "sha256": "05d908903c32ab23dbdeb4b39cd21d9165349095b52c2aea80e45cb3d4f45578",
+  "bytes": 391
+ },
+ {
+  "bundle": "e327q-quantized-audit-2026-11-25",
+  "seal": "OMEGA-000000296",
+  "file": "files/e327q-quantized-audit-2026-11-25/E327Q_LIMITATIONS.md",
+  "sha256": "d27fbbadc3d1d5543e572859213e40743b18e8ada5add52d8400aa5a3460ece3",
+  "bytes": 944
+ },
+ {
+  "bundle": "e330-live-state-attestation-2026-11-25",
+  "seal": "OMEGA-000000294",
+  "file": "files/e330-live-state-attestation-2026-11-25/E330_LIMITATIONS.md",
+  "sha256": "be5966a5c6832755c4cd342ced828e42b69743552e113a9f53f810b3b2a297b4",
+  "bytes": 850
+ },
+ {
+  "bundle": "e331-schedule-transfer-2026-11-25",
+  "seal": "OMEGA-000000298",
+  "file": "files/e331-schedule-transfer-2026-11-25/E331_LIMITATIONS.md",
+  "sha256": "d699469281c8ad88afbc01ea46125e032666664683b78c28a398298f03982171",
+  "bytes": 1527
+ },
+ {
+  "bundle": "e331-silent-drift-2026-11-25",
+  "seal": "OMEGA-000000299",
+  "file": "files/e331-silent-drift-2026-11-25/E331_LIMITATIONS.md",
+  "sha256": "d84c10d95cd026f2d91e2324f1ed981478a96c90932be468581ae92150eb1d60",
+  "bytes": 1842
+ },
+ {
+  "bundle": "e331d-silent-drift-2026-11-25",
+  "seal": "OMEGA-000000302",
+  "file": "files/e331d-silent-drift-2026-11-25/E331_LIMITATIONS.md",
+  "sha256": "d84c10d95cd026f2d91e2324f1ed981478a96c90932be468581ae92150eb1d60",
+  "bytes": 1842
+ },
+ {
+  "bundle": "e331l-rule-leases-2026-11-25",
+  "seal": "OMEGA-000000307",
+  "file": "files/e331l-rule-leases-2026-11-25/E331L_LIMITATIONS.md",
+  "sha256": "41a1eb05a27032aab4956ce88be8262b2f44adc920849c3ef89e00db94e25b74",
+  "bytes": 1536
+ },
+ {
+  "bundle": "e332-sequential-certificate-2026-11-25",
+  "seal": "OMEGA-000000300",
+  "file": "files/e332-sequential-certificate-2026-11-25/E332_LIMITATIONS.md",
+  "sha256": "bc8c997ea63ca2ea19b388cef06a06073cfbc434f4d51abf610e950cb0937e8c",
+  "bytes": 884
+ },
+ {
+  "bundle": "e333-audit-budget-2026-11-25",
+  "seal": "OMEGA-000000304",
+  "file": "files/e333-audit-budget-2026-11-25/E333_LIMITATIONS.md",
+  "sha256": "59272d5be5e0fd9d9f7ee67c4079c097cbcdd41f64fbde0b596f6b32127706e5",
+  "bytes": 1288
+ },
+ {
+  "bundle": "e333-transition-closure-2026-11-25",
+  "seal": "OMEGA-000000309",
+  "file": "files/e333-transition-closure-2026-11-25/E333_LIMITATIONS.md",
+  "sha256": "8e44f845a82d3e8e62acc7833fdd596227185d4164f90c11ea61a9bce3923062",
+  "bytes": 953
+ },
+ {
+  "bundle": "e334-buying-disjointness-2026-11-25",
+  "seal": "OMEGA-000000308",
+  "file": "files/e334-buying-disjointness-2026-11-25/E334_LIMITATIONS.md",
+  "sha256": "d69fdf9090780714ac80833ef4a5fbf18a266ecf6c0a4d0b9c263cfb44787123",
+  "bytes": 826
+ },
+ {
+  "bundle": "e335-pre-purchase-verification-2026-11-26",
+  "seal": "OMEGA-000000312",
+  "file": "files/e335-pre-purchase-verification-2026-11-26/E335_LIMITATIONS.md",
+  "sha256": "28ad7dcb9c0cfe896b553e9e9e2035a7046629a22b1ebd6da0cbe41e84f1d770",
+  "bytes": 982
+ },
+ {
+  "bundle": "e336-pooled-audit-2026-11-26",
+  "seal": "OMEGA-000000311",
+  "file": "files/e336-pooled-audit-2026-11-26/E336_LIMITATIONS.md",
+  "sha256": "7071cc3e33d2307aff98e0af379aa40bef900eb534de87569579b4ad831b81a1",
+  "bytes": 756
+ },
+ {
+  "bundle": "e337-whole-class-certificate-2026-11-26",
+  "seal": "OMEGA-000000323",
+  "file": "files/e337-whole-class-certificate-2026-11-26/E337_LIMITATIONS.md",
+  "sha256": "36e462179c9dc572f29fb2d701857f3f2ab8cd569ada47d00358b06bb6212575",
+  "bytes": 712
+ },
+ {
+  "bundle": "e338-repeated-partitions-2026-11-26",
+  "seal": "OMEGA-000000313",
+  "file": "files/e338-repeated-partitions-2026-11-26/E338_LIMITATIONS.md",
+  "sha256": "9ca15a0e59fb8a94172b8314d2a6a5616b92e6640e65502b8b8d97a69a1c29a4",
+  "bytes": 900
+ },
+ {
+  "bundle": "e339-cost-of-trust-2026-11-26",
+  "seal": "OMEGA-000000314",
+  "file": "files/e339-cost-of-trust-2026-11-26/E339_LIMITATIONS.md",
+  "sha256": "20f19d660ad087b5183a99a1e43515f52d7c1251a6ba9757a058dbb6dbb9aa55",
+  "bytes": 1095
+ },
+ {
+  "bundle": "e340-noisy-audit-2026-11-26",
+  "seal": "OMEGA-000000316",
+  "file": "files/e340-noisy-audit-2026-11-26/E340_LIMITATIONS.md",
+  "sha256": "80ee8fd67bbc647d8d0a5d17f28161c2fda91ece156143da0a5575a54d35ac5b",
+  "bytes": 908
+ },
+ {
+  "bundle": "e340p-certificate-pipeline-2026-11-26",
+  "seal": "OMEGA-000000317",
+  "file": "files/e340p-certificate-pipeline-2026-11-26/E340P_LIMITATIONS.md",
+  "sha256": "510b7ca103b8cc770aa977a6d8dcc17922c3039b16f6d616ffe48ead33705c62",
+  "bytes": 1101
+ },
+ {
+  "bundle": "e341-reread-split-2026-11-26",
+  "seal": "OMEGA-000000318",
+  "file": "files/e341-reread-split-2026-11-26/E341_LIMITATIONS.md",
+  "sha256": "674e943a944cb45d898a091595a5cc212494951241d0854812fad37ef0a371eb",
+  "bytes": 810
+ },
+ {
+  "bundle": "e341m-midpipeline-2026-11-26",
+  "seal": "OMEGA-000000319",
+  "file": "files/e341m-midpipeline-2026-11-26/E341M_LIMITATIONS.md",
+  "sha256": "fc71a67e546cbf6c65e879f74f71fc3e59e8b41ccafc7cbfef71d77a581e68ae",
+  "bytes": 1077
+ },
+ {
+  "bundle": "e342-adaptive-cascade-2026-11-26",
+  "seal": "OMEGA-000000320",
+  "file": "files/e342-adaptive-cascade-2026-11-26/E342_LIMITATIONS.md",
+  "sha256": "1961d34a531b59f0b837ce096cbf75736e62b09ab75babf20b5242bead4d783a",
+  "bytes": 814
+ },
+ {
+  "bundle": "e342r-retry-policy-2026-11-26",
+  "seal": "OMEGA-000000322",
+  "file": "files/e342r-retry-policy-2026-11-26/E342R_LIMITATIONS.md",
+  "sha256": "3c523c7c65d64e67a2d3684152167efdaea958c55f6f8f33ede1bc727736311c",
+  "bytes": 1042
+ },
+ {
+  "bundle": "e343-class-certificates-2026-11-26",
+  "seal": "OMEGA-000000328",
+  "file": "files/e343-class-certificates-2026-11-26/E343_LIMITATIONS.md",
+  "sha256": "102524797c1dacdc7a3dbb880a513d6705b829abc4633351bcd80ccbcdf31bd9",
+  "bytes": 1300
+ },
+ {
+  "bundle": "e343g-governed-identification-2026-11-26",
+  "seal": "OMEGA-000000330",
+  "file": "files/e343g-governed-identification-2026-11-26/E343G_LIMITATIONS.md",
+  "sha256": "d8d8792638293cf0e6b4087b8cf764e0fae64e0f29afc9fab1e99d00a759b4b7",
+  "bytes": 1540
+ },
+ {
+  "bundle": "e343x-flaky-purchase-2026-11-26",
+  "seal": "OMEGA-000000331",
+  "file": "files/e343x-flaky-purchase-2026-11-26/E343X_LIMITATIONS.md",
+  "sha256": "17d87f51a025eba7dbab8b5649e4fdfff6a39c5b4ea69b229addf602b7e37286",
+  "bytes": 947
+ },
+ {
+  "bundle": "e344-refusal-guided-reread-2026-11-26",
+  "seal": "OMEGA-000000332",
+  "file": "files/e344-refusal-guided-reread-2026-11-26/E344_LIMITATIONS.md",
+  "sha256": "fc3b03fb5497cfdfd8230e70d1da4be60bd3fcfb4a64904b94f98cb4d5b795c4",
+  "bytes": 979
+ },
+ {
+  "bundle": "e344p-cross-process-2026-11-26",
+  "seal": "OMEGA-000000334",
+  "file": "files/e344p-cross-process-2026-11-26/E344P_LIMITATIONS.md",
+  "sha256": "c5dbb77eee5cdf172ef5d5a7d6aa710c6e6782ecabe51e8c794a29d15e58d42c",
+  "bytes": 1812
+ },
+ {
+  "bundle": "e345-repair-budget-2026-11-26",
+  "seal": "OMEGA-000000335",
+  "file": "files/e345-repair-budget-2026-11-26/E345_LIMITATIONS.md",
+  "sha256": "491d54d2c1e95a5397ff9e43206b0c3ea6fd0fe5531c175b1f66718aa3b7f5d7",
+  "bytes": 787
+ },
+ {
+  "bundle": "e345r-immediate-revocation-2026-11-26",
+  "seal": "OMEGA-000000338",
+  "file": "files/e345r-immediate-revocation-2026-11-26/E345R_LIMITATIONS.md",
+  "sha256": "42f52f41d5c535688ea56a42e5ba6f04bf28de3d275c0a5dacce4b126854c70c",
+  "bytes": 1369
+ },
+ {
+  "bundle": "e346-exact-minimum-2026-11-26",
+  "seal": "OMEGA-000000337",
+  "file": "files/e346-exact-minimum-2026-11-26/E346_LIMITATIONS.md",
+  "sha256": "bb1e93c57fcf51ecb9799eda0b5d08387801021eff5a9d057a6f6042f3e54a4c",
+  "bytes": 1231
+ },
+ {
+  "bundle": "e346l-signed-lift-2026-11-26",
+  "seal": "OMEGA-000000342",
+  "file": "files/e346l-signed-lift-2026-11-26/E346L_LIMITATIONS.md",
+  "sha256": "b8f677ff5e75f98d27b7eaa0523b275587f3e2a99066a73a9f547f549c5a5370",
+  "bytes": 1199
+ },
+ {
+  "bundle": "e347-replacement-2026-11-26",
+  "seal": "OMEGA-000000339",
+  "file": "files/e347-replacement-2026-11-26/E347_LIMITATIONS.md",
+  "sha256": "c80d420f28e1aff89e0b01a5453a3dbd680b45e38a6b38dc5e0e5704a13441e7",
+  "bytes": 788
+ },
+ {
+  "bundle": "e348-robustness-ceiling-2026-11-26",
+  "seal": "OMEGA-000000340",
+  "file": "files/e348-robustness-ceiling-2026-11-26/E348_LIMITATIONS.md",
+  "sha256": "03d5a272a51dff11a01483415e133f0d1f29b11e973978b5fe17d7879242ac4b",
+  "bytes": 1315
+ },
+ {
+  "bundle": "e349-source-diversity-2026-11-26",
+  "seal": "OMEGA-000000341",
+  "file": "files/e349-source-diversity-2026-11-26/E349_LIMITATIONS.md",
+  "sha256": "8b9874d440b000704c378b507238910c9744b7fa7a52cc46a3ebc59d1b054dea",
+  "bytes": 787
+ },
+ {
+  "bundle": "e350-regional-blindness-2026-11-26",
+  "seal": "OMEGA-000000354",
+  "file": "files/e350-regional-blindness-2026-11-26/E350_LIMITATIONS.md",
+  "sha256": "bb645715388bd054e8e98eb92a21ced852f03e69b1ce6177b2736e1526cd5517",
+  "bytes": 1342
+ },
+ {
+  "bundle": "e350g-lift-governance-2026-11-26",
+  "seal": "OMEGA-000000351",
+  "file": "files/e350g-lift-governance-2026-11-26/E350G_LIMITATIONS.md",
+  "sha256": "7514c0525c9d940b24b3d9d973be41a870a9fe57413941d6cb6d2fce8cd7bced",
+  "bytes": 1149
+ },
+ {
+  "bundle": "e351-live-assurance-2026-11-26",
+  "seal": "OMEGA-000000350",
+  "file": "files/e351-live-assurance-2026-11-26/E351_LIMITATIONS.md",
+  "sha256": "f624ef412ea1a18de7b0bc3c01465bf35197a83340aeb88d95fc0e47e86060a0",
+  "bytes": 763
+ },
+ {
+  "bundle": "e352-source-correlation-2026-11-26",
+  "seal": "OMEGA-000000357",
+  "file": "files/e352-source-correlation-2026-11-26/E352_LIMITATIONS.md",
+  "sha256": "4c07baffbc8a3aa35e8e3c4d30324fe9efde7e8600dd921a1cbf7536c3b664ad",
+  "bytes": 790
+ },
+ {
+  "bundle": "e352q-lift-quota-2026-11-26",
+  "seal": "OMEGA-000000362",
+  "file": "files/e352q-lift-quota-2026-11-26/E352Q_LIMITATIONS.md",
+  "sha256": "38a1ab60c0a223883f564e8afb7cdcdb6f9b5e63ed5343982b8b3a80b543dfde",
+  "bytes": 1047
+ },
+ {
+  "bundle": "e353-drift-detection-2026-11-26",
+  "seal": "OMEGA-000000364",
+  "file": "files/e353-drift-detection-2026-11-26/E353_LIMITATIONS.md",
+  "sha256": "5d618dd3193c8886fd6b006fbad0b6b2392ecbc02d72edba14ffa24d05ef0c90",
+  "bytes": 1190
+ },
+ {
+  "bundle": "e353p-signed-policy-2026-11-26",
+  "seal": "OMEGA-000000365",
+  "file": "files/e353p-signed-policy-2026-11-26/E353P_LIMITATIONS.md",
+  "sha256": "0f306414d6f9106679e5e85a1b2b2cb8b4214efc77c2312b56b9894a7888a212",
+  "bytes": 1141
+ },
+ {
+  "bundle": "e354-out-of-class-2026-11-26",
+  "seal": "OMEGA-000000367",
+  "file": "files/e354-out-of-class-2026-11-26/E354_LIMITATIONS.md",
+  "sha256": "35d8db69789d321f384d7733964f761a483c6d15fba7e458fbcda08a564261b1",
+  "bytes": 1188
+ },
+ {
+  "bundle": "e354b-pbft-monotonic-safety-2026-11-26",
+  "seal": "OMEGA-000000366",
+  "file": "files/e354b-pbft-monotonic-safety-2026-11-26/E354B_LIMITATIONS.md",
+  "sha256": "59ce9fe2f27b366fd43ce72d835b809126512e9e14c0828981c8c9872f040346",
+  "bytes": 859
+ },
+ {
+  "bundle": "e354p-policy-bound-ledger-2026-11-26",
+  "seal": "OMEGA-000000368",
+  "file": "files/e354p-policy-bound-ledger-2026-11-26/E354P_LIMITATIONS.md",
+  "sha256": "a05a25df99e25563fa3780bba17e016ce730f2b782df460106c8e878fe9a4df5",
+  "bytes": 980
+ },
+ {
+  "bundle": "e355a-pbft-anchored-ledger-2026-11-26",
+  "seal": "OMEGA-000000369",
+  "file": "files/e355a-pbft-anchored-ledger-2026-11-26/E355A_LIMITATIONS.md",
+  "sha256": "95ee7490b5f367c084f328bb0423fad4c7e7220c3f148bc1cee8b86a713becb7",
+  "bytes": 1193
+ },
+ {
+  "bundle": "e356-superorganism-name-2026-11-26",
+  "seal": "OMEGA-000000370",
+  "file": "files/e356-superorganism-name-2026-11-26/E356_LIMITATIONS.md",
+  "sha256": "d37061b6aa96582290d9fda3f3c07fb872deca176cd375bea1b5ae4b0bfc3ed1",
+  "bytes": 916
+ },
+ {
+  "bundle": "e357-superorganism-docket-2026-11-26",
+  "seal": "OMEGA-000000373",
+  "file": "files/e357-superorganism-docket-2026-11-26/E357_LIMITATIONS.md",
+  "sha256": "ce8145ae7894e104dfc48dd7b4578cd9c6103f6d64f24ce7fe7ccc02271cdd75",
+  "bytes": 512
+ },
+ {
+  "bundle": "e357a-anchor-before-accept-2026-11-26",
+  "seal": "OMEGA-000000372",
+  "file": "files/e357a-anchor-before-accept-2026-11-26/E357A_LIMITATIONS.md",
+  "sha256": "9591868648b6a1fa53853bab9b6ecd50990640d0d60c254e3cbd5cf089b165db",
+  "bytes": 761
+ },
+ {
+  "bundle": "e358-two-layer-drift-2026-11-26",
+  "seal": "OMEGA-000000376",
+  "file": "files/e358-two-layer-drift-2026-11-26/E358_LIMITATIONS.md",
+  "sha256": "cd2f5c02650ee61148e9f71e60fee51fbee9509c5a259dabf9d9da2d851b3a3b",
+  "bytes": 956
+ },
+ {
+  "bundle": "e358c-governed-recovery-2026-11-26",
+  "seal": "OMEGA-000000375",
+  "file": "files/e358c-governed-recovery-2026-11-26/E358C_LIMITATIONS.md",
+  "sha256": "dd41293e5558b6821511752362d05f4a59a3591613bb2a2946db54722b2e6f83",
+  "bytes": 603
+ },
+ {
+  "bundle": "e358s-surface-convergence-2026-11-26",
+  "seal": "OMEGA-000000377",
+  "file": "files/e358s-surface-convergence-2026-11-26/E358S_LIMITATIONS.md",
+  "sha256": "74ede4f7a9e25cf3c4380f2210b091e7fecc96bc057f6bcc9eba1dc1f31453c7",
+  "bytes": 389
+ },
+ {
+  "bundle": "e359-quorum-law-2026-11-26",
+  "seal": "OMEGA-000000378",
+  "file": "files/e359-quorum-law-2026-11-26/E359_LIMITATIONS.md",
+  "sha256": "540630b5a136ace14a0b429df53e38ad33db6a5605853a773cfbbaadfb94c3b9",
+  "bytes": 568
+ },
+ {
+  "bundle": "e360-quorum-law-live-2026-11-26",
+  "seal": "OMEGA-000000380",
+  "file": "files/e360-quorum-law-live-2026-11-26/E360_LIMITATIONS.md",
+  "sha256": "240c7bbfc4bc17fd8d7680693a82931f7c32d299b48029c1734796fcada71817",
+  "bytes": 568
+ },
+ {
+  "bundle": "e360r-policy-admin-rotation-2026-11-26",
+  "seal": "OMEGA-000000379",
+  "file": "files/e360r-policy-admin-rotation-2026-11-26/E360R_LIMITATIONS.md",
+  "sha256": "94fa34faaca557e1c93aedb26696bd32dc39e64398e97f935fed15b2a7261908",
+  "bytes": 546
+ },
+ {
+  "bundle": "e361-cost-curve-2026-11-26",
+  "seal": "OMEGA-000000381",
+  "file": "files/e361-cost-curve-2026-11-26/E361_LIMITATIONS.md",
+  "sha256": "11d7d6b1f65c56a1b89541e40abf7765c2f0afdba674ca74063cea03fba4fe30",
+  "bytes": 568
+ },
+ {
+  "bundle": "e361r-detection-recovery-2026-11-26",
+  "seal": "OMEGA-000000382",
+  "file": "files/e361r-detection-recovery-2026-11-26/E361R_LIMITATIONS.md",
+  "sha256": "64a893b134e3726f570aa76047899ba3a35fb8d1e65c86fa89e5b203def1a096",
+  "bytes": 1010
+ },
+ {
+  "bundle": "e362-targeted-quorum-2026-11-26",
+  "seal": "OMEGA-000000383",
+  "file": "files/e362-targeted-quorum-2026-11-26/E362_LIMITATIONS.md",
+  "sha256": "09a18f9b97f49c0ac14d7bed80b1f2813449a8e9aa1f5904ce13e82c3a4c3a63",
+  "bytes": 568
+ },
+ {
+  "bundle": "e362b-batched-anchor-2026-11-26",
+  "seal": "OMEGA-000000384",
+  "file": "files/e362b-batched-anchor-2026-11-26/E362B_LIMITATIONS.md",
+  "sha256": "428f6e98fb5a681b1cfee776716128824183a976dfb327db2a8ee15aa601d712",
+  "bytes": 637
+ },
+ {
+  "bundle": "e363-audit-quorum-2026-11-26",
+  "seal": "OMEGA-000000387",
+  "file": "files/e363-audit-quorum-2026-11-26/E363_LIMITATIONS.md",
+  "sha256": "adfe07f9438c91c8c00ecc19acf7e6d28fb03b50f62577316f5a00afefeeb70a",
+  "bytes": 475
+ },
+ {
+  "bundle": "e363a-self-healing-colony-2026-11-26",
+  "seal": "OMEGA-000000388",
+  "file": "files/e363a-self-healing-colony-2026-11-26/E363A_LIMITATIONS.md",
+  "sha256": "f0ea9287808e48e8bc901ab25913864823c2bc8a4c576f74971e610dba6bf479",
+  "bytes": 948
+ },
+ {
+  "bundle": "e363l-recovery-lease-2026-11-26",
+  "seal": "OMEGA-000000386",
+  "file": "files/e363l-recovery-lease-2026-11-26/E363L_LIMITATIONS.md",
+  "sha256": "8cc6d7aa5a7dbb51277c28f07548ee03c58efe3ecda5f8bb38943e2d438f55cd",
+  "bytes": 840
+ },
+ {
+  "bundle": "e364-schedule-timing-2026-11-26",
+  "seal": "OMEGA-000000389",
+  "file": "files/e364-schedule-timing-2026-11-26/E364_LIMITATIONS.md",
+  "sha256": "96e700bfbcbaa08ce69d8dd01d90e5e15d28da8f519481910715e7ef82f00926",
+  "bytes": 1516
+ },
+ {
+  "bundle": "e365-superorganism-doctrine-2026-11-26",
+  "seal": "OMEGA-000000390",
+  "file": "files/e365-superorganism-doctrine-2026-11-26/E365_LIMITATIONS.md",
+  "sha256": "1df1206b7b123a288c9b13414bcaad0f0476d89f9e0da3ae83e2755fa8a77657",
+  "bytes": 361
+ },
+ {
+  "bundle": "e366-independence-2026-11-26",
+  "seal": "OMEGA-000000391",
+  "file": "files/e366-independence-2026-11-26/E366_LIMITATIONS.md",
+  "sha256": "c0064f97fc73e8057cd4249c8bb96db47d954c6e451eafb59e2d3610be489078",
+  "bytes": 568
+ },
+ {
+  "bundle": "e367-fallible-anchor-quorum-2026-11-26",
+  "seal": "OMEGA-000000392",
+  "file": "files/e367-fallible-anchor-quorum-2026-11-26/E367_LIMITATIONS.md",
+  "sha256": "8c978379641528b6491f3e294c5b35cf665fd7b49390ff9e723addecd9670348",
+  "bytes": 775
+ },
+ {
+  "bundle": "e368-correlated-audit-2026-11-26",
+  "seal": "OMEGA-000000394",
+  "file": "files/e368-correlated-audit-2026-11-26/E368_LIMITATIONS.md",
+  "sha256": "2d11c7981593df8406c14df4f841eedf8ee5785ad2658162cf1ffc4fd302f30a",
+  "bytes": 475
+ },
+ {
+  "bundle": "e368a-common-mode-limit-2026-11-26",
+  "seal": "OMEGA-000000396",
+  "file": "files/e368a-common-mode-limit-2026-11-26/E368A_LIMITATIONS.md",
+  "sha256": "a42797d56092bd50f9674436e37c8ef943ea891b8bc804a32fbb83f4b85c8feb",
+  "bytes": 841
+ },
+ {
+  "bundle": "e368b-synchronous-batch-anchor-2026-11-26",
+  "seal": "OMEGA-000000402",
+  "file": "files/e368b-synchronous-batch-anchor-2026-11-26/E368B_LIMITATIONS.md",
+  "sha256": "623fb8cba25fd4a69275b839bb20b7e79c8ab214e51bbcf6d14a244696ecd5a7",
+  "bytes": 758
+ },
+ {
+  "bundle": "e368x-exception-recovery-2026-11-26",
+  "seal": "OMEGA-000000395",
+  "file": "files/e368x-exception-recovery-2026-11-26/E368X_LIMITATIONS.md",
+  "sha256": "69210b8700820907a1bc7dc0755b37d66cb8070567554285a7e934687ecac081",
+  "bytes": 924
+ },
+ {
+  "bundle": "e369-flat-budget-2026-11-26",
+  "seal": "OMEGA-000000404",
+  "file": "files/e369-flat-budget-2026-11-26/E369_LIMITATIONS.md",
+  "sha256": "54971b5311200b8fd310db1f2336e3fd356b50a7a865647cc9c72247506e3cc8",
+  "bytes": 1263
+ },
+ {
+  "bundle": "e369u-exception-union-2026-11-26",
+  "seal": "OMEGA-000000400",
+  "file": "files/e369u-exception-union-2026-11-26/E369U_LIMITATIONS.md",
+  "sha256": "45051003b66972394a98e981597e3c95aa811de4f1cd5b98625530145551f430",
+  "bytes": 648
+ },
+ {
+  "bundle": "e370-superorganism-doctrine-v2-2026-11-26",
+  "seal": "OMEGA-000000397",
+  "file": "files/e370-superorganism-doctrine-v2-2026-11-26/E370_LIMITATIONS.md",
+  "sha256": "b4167832bf52a8a4a393874c4bfc9c99630e9397fdb2f5d31b395561f00af79e",
+  "bytes": 361
+ },
+ {
+  "bundle": "e371-superorganism-lab-2026-11-26",
+  "seal": "OMEGA-000000403",
+  "file": "files/e371-superorganism-lab-2026-11-26/E371_LIMITATIONS.md",
+  "sha256": "d2a45edf8e3a040bc2e82136e60d4057023404aa96fa7f0d5dc3778ca30bc8e4",
+  "bytes": 195
+ },
+ {
+  "bundle": "e371a-common-mode-limit-2026-11-26",
+  "seal": "OMEGA-000000399",
+  "file": "files/e371a-common-mode-limit-2026-11-26/E371A_LIMITATIONS.md",
+  "sha256": "30c1c2d4de649c823194087b40937e0658574be1a785bde5504be76d8ed165a2",
+  "bytes": 738
+ },
+ {
+  "bundle": "e372a-source-independence-2026-11-26",
+  "seal": "OMEGA-000000408",
+  "file": "files/e372a-source-independence-2026-11-26/E372A_LIMITATIONS.md",
+  "sha256": "6d8cb8151fd6c1b0a7778920cfa3d88f42a7ea2cc345d2bf5d140437c746c7be",
+  "bytes": 693
+ },
+ {
+  "bundle": "e372n-noisy-union-lease-2026-11-26",
+  "seal": "OMEGA-000000406",
+  "file": "files/e372n-noisy-union-lease-2026-11-26/E372N_LIMITATIONS.md",
+  "sha256": "c45ceb7b00aab865c4201db7af4e9fa9baa6e8e72dc3c6f33f14d38bc89a2208",
+  "bytes": 614
+ },
+ {
+  "bundle": "e372t-transient-drift-2026-11-26",
+  "seal": "OMEGA-000000409",
+  "file": "files/e372t-transient-drift-2026-11-26/E372T_LIMITATIONS.md",
+  "sha256": "e076ed5507d323975ce0bbb6dbf0911ea8534dda69b9ea3e6c041fc71b51a3d2",
+  "bytes": 1320
+ },
+ {
+  "bundle": "e372u-unidentifiable-2026-11-26",
+  "seal": "OMEGA-000000407",
+  "file": "files/e372u-unidentifiable-2026-11-26/E372-U_LIMITATIONS.md",
+  "sha256": "3e9712c34907bae21fa75bde080d1e991dbb4d926c4d288e43782d1d9a4021e0",
+  "bytes": 327
+ },
+ {
+  "bundle": "e373a-correlation-curve-2026-11-26",
+  "seal": "OMEGA-000000411",
+  "file": "files/e373a-correlation-curve-2026-11-26/E373A_LIMITATIONS.md",
+  "sha256": "7d70134b8048520c24a26e0d30d2f288aa6d3a8d143faa366d7badfe17a093fc",
+  "bytes": 715
+ },
+ {
+  "bundle": "e373d-cross-process-batch-2026-11-26",
+  "seal": "OMEGA-000000410",
+  "file": "files/e373d-cross-process-batch-2026-11-26/E373D_LIMITATIONS.md",
+  "sha256": "fbccfb3ce3fbe0d211f02add8df981eb5d6d3157f68ddc1bc2ac464aea8336db",
+  "bytes": 743
+ },
+ {
+  "bundle": "e374-discrete-ast-rsi-transfer-2026-11-26",
+  "seal": "OMEGA-000000417",
+  "file": "files/e374-discrete-ast-rsi-transfer-2026-11-26/E374_LIMITATIONS.md",
+  "sha256": "2fd66b0fad405caeaee0b3e6daf1a631f312178f60701db997306226ea937d3a",
+  "bytes": 742
+ },
+ {
+  "bundle": "e374a-source-diversity-2026-11-26",
+  "seal": "OMEGA-000000415",
+  "file": "files/e374a-source-diversity-2026-11-26/E374A_LIMITATIONS.md",
+  "sha256": "80a3fc8edd7267d9c87d304fd8d9d4e01f3b865495922b51ee8754591dabaab1",
+  "bytes": 717
+ },
+ {
+  "bundle": "e374c-read-independence-2026-11-26",
+  "seal": "OMEGA-000000412",
+  "file": "files/e374c-read-independence-2026-11-26/E374C_LIMITATIONS.md",
+  "sha256": "4ea39c10d2ba6d78ce3f74436aa0b9f1fa970bd2394726bd8f3dd38cefdb8185",
+  "bytes": 714
+ },
+ {
+  "bundle": "e374l-leased-queue-2026-11-26",
+  "seal": "OMEGA-000000418",
+  "file": "files/e374l-leased-queue-2026-11-26/E374L_LIMITATIONS.md",
+  "sha256": "ecc4f1582f7f8bfd26f08e2553d92469a35baa4cf2ed6b39dd058bb43bd7f8f3",
+  "bytes": 843
+ },
+ {
+  "bundle": "e375-used-set-law-2026-11-26",
+  "seal": "OMEGA-000000413",
+  "file": "files/e375-used-set-law-2026-11-26/E375_LIMITATIONS.md",
+  "sha256": "65c98323dc56a0b993b00bac3b18a26f58708889110603c174e808029e0fc396",
+  "bytes": 1324
+ },
+ {
+  "bundle": "e376-discrete-ast-meta-rsi-transfer-2026-11-26",
+  "seal": "OMEGA-000000420",
+  "file": "files/e376-discrete-ast-meta-rsi-transfer-2026-11-26/E376_LIMITATIONS.md",
+  "sha256": "57f8d1290964fc7f73aab869cef34e04eec3eb202913308ad1f15c9347d57e87",
+  "bytes": 737
+ },
+ {
+  "bundle": "e376a-source-diversity-powered-2026-11-26",
+  "seal": "OMEGA-000000421",
+  "file": "files/e376a-source-diversity-powered-2026-11-26/E376A_LIMITATIONS.md",
+  "sha256": "f67bde2ee100be276a13303df09be5e10bf78b1e25c52ca63b5fc893f90b2f51",
+  "bytes": 695
+ },
+ {
+  "bundle": "e376m-minimax-allocation-2026-11-26",
+  "seal": "OMEGA-000000426",
+  "file": "files/e376m-minimax-allocation-2026-11-26/E376M_LIMITATIONS.md",
+  "sha256": "960b44d039f119d76730e2f365ccf92ef37a25e96879c8955092b651d0423c0a",
+  "bytes": 769
+ },
+ {
+  "bundle": "e376n-noise-curve-2026-11-26",
+  "seal": "OMEGA-000000419",
+  "file": "files/e376n-noise-curve-2026-11-26/E376N_LIMITATIONS.md",
+  "sha256": "9108d97c07afae11ae28be8f974667768310818dd3a3e8ae05404d55f38af4b0",
+  "bytes": 697
+ },
+ {
+  "bundle": "e377-powered-ast-meta-rsi-transfer-2026-11-26",
+  "seal": "OMEGA-000000425",
+  "file": "files/e377-powered-ast-meta-rsi-transfer-2026-11-26/E377_LIMITATIONS.md",
+  "sha256": "32e853b0cc1d84835be863bb80e5d8cece1bee010709a75eeaa86d5d3dedee8b",
+  "bytes": 737
+ },
+ {
+  "bundle": "e377r-receipt-store-2026-11-26",
+  "seal": "OMEGA-000000422",
+  "file": "files/e377r-receipt-store-2026-11-26/E377R_LIMITATIONS.md",
+  "sha256": "b39632ee3abe819e6883a3497530d12ae5d1c23aed9c56a04eb07cfdc98c7f3a",
+  "bytes": 749
+ },
+ {
+  "bundle": "e378a-effect-size-2026-11-26",
+  "seal": "OMEGA-000000429",
+  "file": "files/e378a-effect-size-2026-11-26/E378A_LIMITATIONS.md",
+  "sha256": "6e60f79bb8b7070a890c2452681ec2743e3bc5998b14840cbd8f8abeeb2b17af",
+  "bytes": 576
+ },
+ {
+  "bundle": "e378q-digest-index-2026-11-26",
+  "seal": "OMEGA-000000424",
+  "file": "files/e378q-digest-index-2026-11-26/E378Q_LIMITATIONS.md",
+  "sha256": "0f2f5418487fe17a47198e387ad5def171ae20a827857234e391734535fc3dbe",
+  "bytes": 729
+ },
+ {
+  "bundle": "e378s-fallible-second-source-2026-11-26",
+  "seal": "OMEGA-000000423",
+  "file": "files/e378s-fallible-second-source-2026-11-26/E378S_LIMITATIONS.md",
+  "sha256": "aabde70946034e6d91d272a8a8c75d5e23b070fb096a13c72ee0999ffc07333a",
+  "bytes": 653
+ },
+ {
+  "bundle": "e379m-certainty-without-truth-2026-11-26",
+  "seal": "OMEGA-000000428",
+  "file": "files/e379m-certainty-without-truth-2026-11-26/E379-M_LIMITATIONS.md",
+  "sha256": "d18ee01c5832a8f0bb2133a52bb814e632f3f0372f36942cdf87845b5633bba9",
+  "bytes": 428
+ },
+ {
+  "bundle": "e380m-shared-memory-2026-11-26",
+  "seal": "OMEGA-000000431",
+  "file": "files/e380m-shared-memory-2026-11-26/E380-M_LIMITATIONS.md",
+  "sha256": "789f726f37238a5b55144af6612a0cb2d78842fe4cc6b6b905f9d4295d585f3e",
+  "bytes": 564
+ },
+ {
+  "bundle": "e381m-shared-memory-missions-2026-11-26",
+  "seal": "OMEGA-000000432",
+  "file": "files/e381m-shared-memory-missions-2026-11-26/E381M_LIMITATIONS.md",
+  "sha256": "27490266b0e06a720c86dcec9a281a53dab21f1a3cd87d943b918c38618a6b96",
+  "bytes": 628
+ },
+ {
+  "bundle": "e382-memory-equivocation-2026-11-26",
+  "seal": "OMEGA-000000435",
+  "file": "files/e382-memory-equivocation-2026-11-26/E382_LIMITATIONS.md",
+  "sha256": "7b76797c2203d323bfebf1f75493af78eaa9cbd17c4d05b67c6b62893f204ce8",
+  "bytes": 937
+ },
+ {
+  "bundle": "e382f-federated-memory-2026-11-26",
+  "seal": "OMEGA-000000436",
+  "file": "files/e382f-federated-memory-2026-11-26/E382F_LIMITATIONS.md",
+  "sha256": "e9e7efdd9b5f24e81c02babcc7ce82205590b3db1884eaef01b25c96be130a1b",
+  "bytes": 440
+ },
+ {
+  "bundle": "e382m-writer-quorum-2026-11-26",
+  "seal": "OMEGA-000000433",
+  "file": "files/e382m-writer-quorum-2026-11-26/E382M_LIMITATIONS.md",
+  "sha256": "ca65204e06822f1e5e2610b218baac62ce03dfeeeb14345a2b66d2f85ca6c1bc",
+  "bytes": 574
+ },
+ {
+  "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+  "seal": "OMEGA-000000438",
+  "file": "files/e383-closed-loop-meta-rsi-python-repair-2026-11-26/E383_LIMITATIONS.md",
+  "sha256": "748053595602203b690c74f764ba5fd127eeb24ac4caac6efedc8c1e4dacdfcc",
+  "bytes": 753
+ },
+ {
+  "bundle": "e383m-durable-memory-2026-11-26",
+  "seal": "OMEGA-000000434",
+  "file": "files/e383m-durable-memory-2026-11-26/E383-M_LIMITATIONS.md",
+  "sha256": "3e6bd47450340a6124180524f8becab6e412907ff2f1006e7680fc33605bd41c",
+  "bytes": 511
+ },
+ {
+  "bundle": "e384f-durable-federated-memory-2026-11-26",
+  "seal": "OMEGA-000000442",
+  "file": "files/e384f-durable-federated-memory-2026-11-26/E384F_LIMITATIONS.md",
+  "sha256": "80c095c49ea7f9aa572b7175df4c2c4bb2957a3ee7c2c13dcab7e87cfaf43385",
+  "bytes": 327
+ },
+ {
+  "bundle": "e384m-effect-intent-2026-11-26",
+  "seal": "OMEGA-000000439",
+  "file": "files/e384m-effect-intent-2026-11-26/E384-M_LIMITATIONS.md",
+  "sha256": "0a5ea011949e4400d853b6efff3514567a12af3300a618e548e11f5c341cca0f",
+  "bytes": 354
+ },
+ {
+  "bundle": "e385-anchor-lag-window-2026-11-26",
+  "seal": "OMEGA-000000445",
+  "file": "files/e385-anchor-lag-window-2026-11-26/E385_LIMITATIONS.md",
+  "sha256": "141a481ddf60b5938dc98b9435d4aebed55017e2ac48580fb473428eba9eed6b",
+  "bytes": 802
+ },
+ {
+  "bundle": "e386f-cross-domain-conflict-2026-11-26",
+  "seal": "OMEGA-000000448",
+  "file": "files/e386f-cross-domain-conflict-2026-11-26/E386F_LIMITATIONS.md",
+  "sha256": "068f870fe422c77e61f0b9e1d5ce72f786ea192a973f3751a5a43a107221a55f",
+  "bytes": 235
+ },
+ {
+  "bundle": "e387-anchor-quorum-2026-11-26",
+  "seal": "OMEGA-000000451",
+  "file": "files/e387-anchor-quorum-2026-11-26/E387_LIMITATIONS.md",
+  "sha256": "f1f61decbee7293d39a02821df6c41b8aac6906d5c940c8140913773ae6e3e5e",
+  "bytes": 828
+ },
+ {
+  "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+  "seal": "OMEGA-000000455",
+  "file": "files/e387f-fallible-conflict-auditor-2026-11-26/E387F_LIMITATIONS.md",
+  "sha256": "dbb2ee49a9f7d29762a954aa0e492670a490c836c5df3c3cf03c80e93f30c540",
+  "bytes": 238
+ },
+ {
+  "bundle": "e388-quorum-frontier-2026-11-26",
+  "seal": "OMEGA-000000456",
+  "file": "files/e388-quorum-frontier-2026-11-26/E388_LIMITATIONS.md",
+  "sha256": "0bec8d45975a03014777e94326048f99f37b48c5d8eba34b5dbd65e3659fb0a6",
+  "bytes": 758
+ },
+ {
+  "bundle": "e389-correlated-failures-2026-11-26",
+  "seal": "OMEGA-000000463",
+  "file": "files/e389-correlated-failures-2026-11-26/E389_LIMITATIONS.md",
+  "sha256": "290ef2d8cd31efe1c31329aafd1085a1e3ac3baa3f0dd3f394cbf0259411cf5d",
+  "bytes": 794
+ },
+ {
+  "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+  "seal": "OMEGA-000000437",
+  "file": "files/e391m-quorum-sealed-memory-2026-11-26/E391M_LIMITATIONS.md",
+  "sha256": "680b793a9666d48afe14e68f66c53a9af4d40f5eda374e09c58172ca47b059c7",
+  "bytes": 730
+ },
+ {
+  "bundle": "e392a-disagreement-audit-2026-11-26",
+  "seal": "OMEGA-000000440",
+  "file": "files/e392a-disagreement-audit-2026-11-26/E392A_LIMITATIONS.md",
+  "sha256": "ab621047c2c17ad4676930e7683a7ce7fdd6c96eb32344da3a6463416911b0bb",
+  "bytes": 524
+ },
+ {
+  "bundle": "e392m-two-host-memory-2026-11-26",
+  "seal": "OMEGA-000000443",
+  "file": "files/e392m-two-host-memory-2026-11-26/E392M_LIMITATIONS.md",
+  "sha256": "8858cd96fe392b2bd7c9a62cd365374a9de8ae4a53920aeb2f947af46bd1e56b",
+  "bytes": 840
+ },
+ {
+  "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+  "seal": "OMEGA-000000450",
+  "file": "files/e393m-quorum-ordered-memory-2026-11-26/E393M_LIMITATIONS.md",
+  "sha256": "6c518d2d1e06803de6fdbe0c6750c16905d8d81a03dd5073e676807dddb4a100",
+  "bytes": 778
+ },
+ {
+  "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+  "seal": "OMEGA-000000449",
+  "file": "files/e393s-shared-memory-doctrine-2026-11-26/E393S_LIMITATIONS.md",
+  "sha256": "63a25a98b7f1b629e838153ecd59b768f6b57a12371f05249563a9f5e4d3c5d3",
+  "bytes": 553
+ },
+ {
+  "bundle": "e394m-compaction-2026-11-26",
+  "seal": "OMEGA-000000447",
+  "file": "files/e394m-compaction-2026-11-26/E394-M_LIMITATIONS.md",
+  "sha256": "9bd0dc727b988686eb709a745cd40a45551bcb6245bc03f4d4e18428b81e3076",
+  "bytes": 428
+ },
+ {
+  "bundle": "e395m-selective-disclosure-2026-11-26",
+  "seal": "OMEGA-000000453",
+  "file": "files/e395m-selective-disclosure-2026-11-26/E395-M_LIMITATIONS.md",
+  "sha256": "4f5ecd37e9e25ae566096b8c7ec714f7bb1eaca2d4bbbb4a2123d2c0d63c5c6e",
+  "bytes": 387
+ },
+ {
+  "bundle": "e396r-replicated-apply-2026-11-26",
+  "seal": "OMEGA-000000454",
+  "file": "files/e396r-replicated-apply-2026-11-26/E396R_LIMITATIONS.md",
+  "sha256": "90ae392398391cf3c5266f1512ca2dc12bc440f519a039135bcdcfe4fb19fad1",
+  "bytes": 572
+ },
+ {
+  "bundle": "e397m-client-enforced-scope-2026-11-26",
+  "seal": "OMEGA-000000459",
+  "file": "files/e397m-client-enforced-scope-2026-11-26/E397-M_LIMITATIONS.md",
+  "sha256": "6bdd474b20517cad96d44c88a6f419668e95e4247a0424008dda3a05fe88ad99",
+  "bytes": 348
+ },
+ {
+  "bundle": "e397r-per-replica-proofs-2026-11-26",
+  "seal": "OMEGA-000000458",
+  "file": "files/e397r-per-replica-proofs-2026-11-26/E397R_LIMITATIONS.md",
+  "sha256": "7abf1652aefb4665e31c9a954082891563e72aa9f35edb3f1ed804076988184c",
+  "bytes": 513
+ },
+ {
+  "bundle": "e398m-revocation-freshness-2026-11-26",
+  "seal": "OMEGA-000000462",
+  "file": "files/e398m-revocation-freshness-2026-11-26/E398-M_LIMITATIONS.md",
+  "sha256": "04fc08ab835e42308e8ef0a222bd0d71f852386f0f96159f75d295f0f5e11c13",
+  "bytes": 343
+ },
+ {
+  "bundle": "e398q-qualifier-integrity-2026-11-26",
+  "seal": "OMEGA-000000475",
+  "file": "files/e398q-qualifier-integrity-2026-11-26/E398Q_LIMITATIONS.md",
+  "sha256": "fbe8dfde33efc055c8d9ec616d31510dc528be965b77756d284f159e44e44d91",
+  "bytes": 509
+ },
+ {
+  "bundle": "e399r-cross-host-proof-2026-11-26",
+  "seal": "OMEGA-000000464",
+  "file": "files/e399r-cross-host-proof-2026-11-26/E399R_LIMITATIONS.md",
+  "sha256": "1e77c5560a965add8add412cb02a58f33203c78f99ac881c97d623beea2a65a4",
+  "bytes": 485
+ },
+ {
+  "bundle": "e400c-public-credibility-2026-11-26",
+  "seal": "OMEGA-000000467",
+  "file": "files/e400c-public-credibility-2026-11-26/E400C_LIMITATIONS.md",
+  "sha256": "ac5b492956a7fca1e335c070d062b78758ac9fe1a7bca31d9aa25cbe5c58061c",
+  "bytes": 358
+ },
+ {
+  "bundle": "e400r-chained-epochs-2026-11-26",
+  "seal": "OMEGA-000000466",
+  "file": "files/e400r-chained-epochs-2026-11-26/E400R_LIMITATIONS.md",
+  "sha256": "bc6fc860d95409fbc2a90f300b24f4e019ff234a4559a5872858e77848dde0a9",
+  "bytes": 417
+ },
+ {
+  "bundle": "e401-epoch-key-continuity-2026-11-26",
+  "seal": "OMEGA-000000469",
+  "file": "files/e401-epoch-key-continuity-2026-11-26/E401_LIMITATIONS.md",
+  "sha256": "a4d99c48a6637f7cb0104d4bfdf2c78290a58c3f3e174438a48ec06bd9e49a62",
+  "bytes": 699
+ },
+ {
+  "bundle": "e401m-grant-attenuation-2026-11-26",
+  "seal": "OMEGA-000000473",
+  "file": "files/e401m-grant-attenuation-2026-11-26/E401-M_LIMITATIONS.md",
+  "sha256": "d415f370f6868f6683471b637232d2fa2bcd4a90a347f87922350b70018d214d",
+  "bytes": 355
+ },
+ {
+  "bundle": "e402c-identity-regeneration-2026-11-26",
+  "seal": "OMEGA-000000474",
+  "file": "files/e402c-identity-regeneration-2026-11-26/E402C_LIMITATIONS.md",
+  "sha256": "b7059ca2b83a99348cbdf79f73bd9213f2a1d2792748c33425958ae57052e5e2",
+  "bytes": 328
+ },
+ {
+  "bundle": "e402r-cross-host-epochs-2026-11-26",
+  "seal": "OMEGA-000000472",
+  "file": "files/e402r-cross-host-epochs-2026-11-26/E402R_LIMITATIONS.md",
+  "sha256": "c2cf0ae66e2f6f46db45f951aec6e8f666de9140f82ae0d3c760639d7661ae48",
+  "bytes": 383
+ },
+ {
+  "bundle": "e403m-governed-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000553",
+  "file": "files/e403m-governed-memory-rsi-2026-11-27/E403M_LIMITATIONS.md",
+  "sha256": "664bbf1d1c30de344596fb23657398d6929e76ef47baa31c0d4a33fe56352eba",
+  "bytes": 848
+ },
+ {
+  "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+  "seal": "OMEGA-000000555",
+  "file": "files/e404m-shared-memory-rsi-drift-2026-11-26/E404M_LIMITATIONS.md",
+  "sha256": "a524b7ebc9ae747f0e1d224d5b9a4310fc580d0657dc66667b9b64eaed191da0",
+  "bytes": 868
+ },
+ {
+  "bundle": "e405m-drift-breaks-champion-2026-11-27",
+  "seal": "OMEGA-000000563",
+  "file": "files/e405m-drift-breaks-champion-2026-11-27/E405M_LIMITATIONS.md",
+  "sha256": "78eceb4575bcdbe588a51396198d96f39061b40efc8a7d62a7aafbd3b604db05",
+  "bytes": 840
+ },
+ {
+  "bundle": "e405x-controlled-drift-2026-11-27",
+  "seal": "OMEGA-000000566",
+  "file": "files/e405x-controlled-drift-2026-11-27/E405X_LIMITATIONS.md",
+  "sha256": "51d0342b6e056eaec23d1a015477c5b9cb69827911866b9104b2156fd3c61e17",
+  "bytes": 1002
+ },
+ {
+  "bundle": "e405z-frozen-exploration-2026-11-27",
+  "seal": "OMEGA-000000570",
+  "file": "files/e405z-frozen-exploration-2026-11-27/E405Z_LIMITATIONS.md",
+  "sha256": "51d0342b6e056eaec23d1a015477c5b9cb69827911866b9104b2156fd3c61e17",
+  "bytes": 1002
+ },
+ {
+  "bundle": "e408r-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000554",
+  "file": "files/e408r-shared-memory-rsi-2026-11-27/E408-R_LIMITATIONS.md",
+  "sha256": "60949d2c252cdacd2226701b1d2f859c77daade4e9d2fc418c5c44960c6e4568",
+  "bytes": 1897
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/E410-M_LIMITATIONS.md",
+  "sha256": "638767c1a5b9a73e81e2ee11162e0027a5fdaef6460660b6cbc02a56bd02ba6d",
+  "bytes": 800
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/E411-M_LIMITATIONS.md",
+  "sha256": "91c1f3878dc5023bb4ff2fde069577cdc5c4cbdb313ce0c5e36ea30ad7dbcb0b",
+  "bytes": 800
+ },
+ {
+  "bundle": "e412m-verified-memory-2026-11-27",
+  "seal": "OMEGA-000000560",
+  "file": "files/e412m-verified-memory-2026-11-27/E412-M_LIMITATIONS.md",
+  "sha256": "ada181952ff66622d9867875644e98ab3290af530bc6b19687393c2f043c03dd",
+  "bytes": 800
+ },
+ {
+  "bundle": "e413m-verified-memory-2026-11-27",
+  "seal": "OMEGA-000000571",
+  "file": "files/e413m-verified-memory-2026-11-27/E413-M_LIMITATIONS.md",
+  "sha256": "089dc0d8e51ebec6537438200841c25b6a7ca3af90558ed0b18c1219d21adb48",
+  "bytes": 800
+ },
+ {
+  "bundle": "e414q-byzantine-tolerance-2026-11-27",
+  "seal": "OMEGA-000000565",
+  "file": "files/e414q-byzantine-tolerance-2026-11-27/E414-Q_LIMITATIONS.md",
+  "sha256": "f8689a0ebef7491e764296437b7c2c9b40383bdc0646b6054334e6cfc39a9c9a",
+  "bytes": 507
+ },
+ {
+  "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+  "seal": "OMEGA-000000562",
+  "file": "files/e416r-code-rsi-crosshost-2026-11-27/E416-R_LIMITATIONS.md",
+  "sha256": "66cae771e3de22843e3f2f99250c6b23f19cc7e037222b17d58f4cfff64f1bc0",
+  "bytes": 1015
+ },
+ {
+  "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000559",
+  "file": "files/e417m-cross-host-memory-rsi-2026-11-27/E417M_LIMITATIONS.md",
+  "sha256": "45529ffc6dcd35a0d2030e13ec86ef01c41e6b177b0787f332ef73b0f238f2ee",
+  "bytes": 894
+ },
+ {
+  "bundle": "e418m-partition-recovery-2026-11-27",
+  "seal": "OMEGA-000000567",
+  "file": "files/e418m-partition-recovery-2026-11-27/E418M_LIMITATIONS.md",
+  "sha256": "c8d7e718297a8809fae6ae1ace911210e40d42137a200c6d58c21a2767141cc9",
+  "bytes": 682
+ },
+ {
+  "bundle": "e419s-memory-scaling-law-2026-11-27",
+  "seal": "OMEGA-000000577",
+  "file": "files/e419s-memory-scaling-law-2026-11-27/E419S_LIMITATIONS.md",
+  "sha256": "c163613a1987d29c650aafce9e5c7b0c16cbe5fffc9128fed31a00d4ab2531db",
+  "bytes": 955
+ },
+ {
+  "bundle": "e420m-division-of-labour-2026-11-27",
+  "seal": "OMEGA-000000575",
+  "file": "files/e420m-division-of-labour-2026-11-27/E420M_LIMITATIONS.md",
+  "sha256": "9246e37804daade5ce69161f8d136fd66ed34ab3bac287bbb72bda9a95fbe5bf",
+  "bytes": 667
+ },
+ {
+  "bundle": "e420x-cross-mission-memory-2026-11-27",
+  "seal": "OMEGA-000000576",
+  "file": "files/e420x-cross-mission-memory-2026-11-27/E420X_LIMITATIONS.md",
+  "sha256": "91cf3ea537aede61d90cdec8805fdd40df178bf60784cd425cd3ad9029079fa1",
+  "bytes": 1408
+ },
+ {
+  "bundle": "e421d-three-host-distributed-2026-11-27",
+  "seal": "OMEGA-000000573",
+  "file": "files/e421d-three-host-distributed-2026-11-27/E421D_LIMITATIONS.md",
+  "sha256": "d5f799cf72182614a08787f8ea35a5c1388b10bc3aeb4dadf1d72b213603613e",
+  "bytes": 956
+ },
+ {
+  "bundle": "e422m-experiment-coordination-2026-11-27",
+  "seal": "OMEGA-000000583",
+  "file": "files/e422m-experiment-coordination-2026-11-27/E422M_LIMITATIONS.md",
+  "sha256": "5a42a526e6b68537627bfa7cbe25823237b05ba9b15210a0a0fc60206f5569af",
+  "bytes": 913
+ },
+ {
+  "bundle": "e422n-negative-knowledge-2026-11-27",
+  "seal": "OMEGA-000000582",
+  "file": "files/e422n-negative-knowledge-2026-11-27/E422N_LIMITATIONS.md",
+  "sha256": "5994c50c7a32b3da85faa8185f930b34d397450973cf51788af2d347ee4a6ea3",
+  "bytes": 1217
+ },
+ {
+  "bundle": "e422x-colony-signal-2026-11-27",
+  "seal": "OMEGA-000000603",
+  "file": "files/e422x-colony-signal-2026-11-27/E422-X_LIMITATIONS.md",
+  "sha256": "37b47908d63502c63d817db01b71f163c509b7e0aab27bbac68359ea7545400c",
+  "bytes": 1083
+ },
+ {
+  "bundle": "e423n-auditor-quorum-2026-11-27",
+  "seal": "OMEGA-000000588",
+  "file": "files/e423n-auditor-quorum-2026-11-27/E423N_LIMITATIONS.md",
+  "sha256": "f75b3af83c150f7fc5484cbfe7541a8aaf7c7c0b5bf91f20aa89d07480cf97b1",
+  "bytes": 1348
+ },
+ {
+  "bundle": "e423r-ranking-reliability-2026-11-27",
+  "seal": "OMEGA-000000585",
+  "file": "files/e423r-ranking-reliability-2026-11-27/E419M_LIMITATIONS.md",
+  "sha256": "d2d1a34e3f8e10a49da5a74dda77db887158a4c5758e43103b5a8df5dd4f558f",
+  "bytes": 562
+ },
+ {
+  "bundle": "e424n-working-set-2026-11-27",
+  "seal": "OMEGA-000000590",
+  "file": "files/e424n-working-set-2026-11-27/E424N_LIMITATIONS.md",
+  "sha256": "a5b3d703eee58cf80433dbcaf66da72be071a7b79ad6e7c15166fbcfd7dbb496",
+  "bytes": 950
+ },
+ {
+  "bundle": "e425-ledger-2026-11-27",
+  "seal": "OMEGA-000000589",
+  "file": "files/e425-ledger-2026-11-27/LEDGER_LIMITATIONS.md",
+  "sha256": "1fdd6aaff4bc38fd4dfc71da1e0a41d649aeb80126b7aa179231f32e9a44e796",
+  "bytes": 696
+ },
+ {
+  "bundle": "e426-cbt-2026-11-27",
+  "seal": "OMEGA-000000591",
+  "file": "files/e426-cbt-2026-11-27/CBT_LIMITATIONS.md",
+  "sha256": "874f501df064015f93dd3ffc03ecea30bee934298f1be766cb07846f2bd5e227",
+  "bytes": 681
+ },
+ {
+  "bundle": "e427-loss-2026-11-27",
+  "seal": "OMEGA-000000593",
+  "file": "files/e427-loss-2026-11-27/LOSS_LIMITATIONS.md",
+  "sha256": "c86e2ccddedf4e9b57a50ce3bd7ed1c6ae867e1918ec719a43c8fd5db513525e",
+  "bytes": 608
+ },
+ {
+  "bundle": "e427n-byzantine-index-2026-11-27",
+  "seal": "OMEGA-000000592",
+  "file": "files/e427n-byzantine-index-2026-11-27/E427N_LIMITATIONS.md",
+  "sha256": "b569ded3907464f4d376ec083151b0a998cf4262eacd45e35efd67caa1cbe20d",
+  "bytes": 866
+ },
+ {
+  "bundle": "e428n-verified-retrieval-2026-11-27",
+  "seal": "OMEGA-000000598",
+  "file": "files/e428n-verified-retrieval-2026-11-27/E428N_LIMITATIONS.md",
+  "sha256": "a52519b97365ac0af9f0f2403bd6a7c1c9cd9b6248b04987dfec3ba8348c41ab",
+  "bytes": 830
+ },
+ {
+  "bundle": "e429-r-2026-11-27",
+  "seal": "OMEGA-000000597",
+  "file": "files/e429-r-2026-11-27/MR_LIMITATIONS.md",
+  "sha256": "994c7143c4f650010f8da90f79e9274a6a18e66a0a9ad0324d8c558a69b06936",
+  "bytes": 629
+ },
+ {
+  "bundle": "e429n-authoritative-payloads-2026-11-27",
+  "seal": "OMEGA-000000601",
+  "file": "files/e429n-authoritative-payloads-2026-11-27/E429N_LIMITATIONS.md",
+  "sha256": "3aab0caf86b531081d2f089a12c24291b4ca0f39da4f2e346e216a33424938b3",
+  "bytes": 816
+ },
+ {
+  "bundle": "e430-a-2026-11-27",
+  "seal": "OMEGA-000000599",
+  "file": "files/e430-a-2026-11-27/RA_LIMITATIONS.md",
+  "sha256": "fbf5838555756b66d3241f3cca3a463d339c54ec1f28340610cc877be2e915c7",
+  "bytes": 606
+ },
+ {
+  "bundle": "e431-t-2026-11-27",
+  "seal": "OMEGA-000000607",
+  "file": "files/e431-t-2026-11-27/RET_LIMITATIONS.md",
+  "sha256": "71869b02a5d2e5f9d7017bb3c5a03c8888d4684e7942b833803a5aee8b30ff8f",
+  "bytes": 640
+ },
+ {
+  "bundle": "e431n-retrieval-pipeline-2026-11-27",
+  "seal": "OMEGA-000000606",
+  "file": "files/e431n-retrieval-pipeline-2026-11-27/E431N_LIMITATIONS.md",
+  "sha256": "ae42313b1494aa9802bfcf7b714b02807d1df4c0f603a84194658f9af71e99a2",
+  "bytes": 885
+ },
+ {
+  "bundle": "e433-e-2026-11-27",
+  "seal": "OMEGA-000000609",
+  "file": "files/e433-e-2026-11-27/E433E_LIMITATIONS.md",
+  "sha256": "ed9c752c23356551efb24640977293877132dae3d383f46f8487ab663adff58f",
+  "bytes": 617
+ },
+ {
+  "bundle": "e433n-cost-frontier-2026-11-27",
+  "seal": "OMEGA-000000610",
+  "file": "files/e433n-cost-frontier-2026-11-27/E433N_LIMITATIONS.md",
+  "sha256": "6248c4a3ebffe0aa4bec064140e37904fddbf84c9a55f2d526899d6ec73269c1",
+  "bytes": 928
+ },
+ {
+  "bundle": "e435-x-2026-11-27",
+  "seal": "OMEGA-000000612",
+  "file": "files/e435-x-2026-11-27/E435X_LIMITATIONS.md",
+  "sha256": "0d26c4c2e5ce79b9ac6da210f3a5e580e45d8f8e9e1298ec1364a8297846327e",
+  "bytes": 576
+ },
+ {
+  "bundle": "e436d-mdd-gate-2026-11-27",
+  "seal": "OMEGA-000000626",
+  "file": "files/e436d-mdd-gate-2026-11-27/E436-D_LIMITATIONS.md",
+  "sha256": "43e80c21033d655dfb6a1faef2e6fe6c3b66c6add7af8222458917df9aa16fe0",
+  "bytes": 609
+ },
+ {
+  "bundle": "e436n-rsi-byzantine-carrier-2026-11-27",
+  "seal": "OMEGA-000000613",
+  "file": "files/e436n-rsi-byzantine-carrier-2026-11-27/E436N_LIMITATIONS.md",
+  "sha256": "b1fdf618cd31829dad142d9293e3efcad0cabafc44345a2f3efd8ce4ad863f15",
+  "bytes": 860
+ },
+ {
+  "bundle": "e437r-lineage-retraction-2026-11-27",
+  "seal": "OMEGA-000000619",
+  "file": "files/e437r-lineage-retraction-2026-11-27/E437R_LIMITATIONS.md",
+  "sha256": "73df5a28d33c4dc993c2855ddece6e0f48169d70243995dd9ce7deb4d41f3511",
+  "bytes": 899
+ },
+ {
+  "bundle": "e438-c-2026-11-27",
+  "seal": "OMEGA-000000617",
+  "file": "files/e438-c-2026-11-27/E438C_LIMITATIONS.md",
+  "sha256": "c1fde1d6cd6e04ed2d0e4744eb4977dbf41eedb886a79b7685ce980c796052c7",
+  "bytes": 581
+ },
+ {
+  "bundle": "e438n-policy-learning-2026-11-27",
+  "seal": "OMEGA-000000620",
+  "file": "files/e438n-policy-learning-2026-11-27/E438N_LIMITATIONS.md",
+  "sha256": "a69419eae12a2a5f5efe6857c7d25bdca4dbcf9b7119206d453d3fb6b090bdae",
+  "bytes": 801
+ },
+ {
+  "bundle": "e439r-late-poison-2026-11-27",
+  "seal": "OMEGA-000000624",
+  "file": "files/e439r-late-poison-2026-11-27/E439R_LIMITATIONS.md",
+  "sha256": "0bfb1e3b0cd1752a94f1ab109b64c5a62d5a7e8c462c9b320f40c5b9b91a8102",
+  "bytes": 832
+ },
+ {
+  "bundle": "e440-v-2026-11-27",
+  "seal": "OMEGA-000000623",
+  "file": "files/e440-v-2026-11-27/E440V_LIMITATIONS.md",
+  "sha256": "16ac02c5050ee17cac8deda8f44f158dbb3845ed9c2b8ce59b56c6f34f0b6534",
+  "bytes": 535
+ },
+ {
+  "bundle": "e440n-denial-of-experiment-2026-11-27",
+  "seal": "OMEGA-000000622",
+  "file": "files/e440n-denial-of-experiment-2026-11-27/E440N_LIMITATIONS.md",
+  "sha256": "d32b0f27a8e347b105b3a32933eebe30aa7135cc5de4663d2ee3fe96e346c3b9",
+  "bytes": 877
+ },
+ {
+  "bundle": "e441r-semantic-audit-2026-11-27",
+  "seal": "OMEGA-000000629",
+  "file": "files/e441r-semantic-audit-2026-11-27/E441R_LIMITATIONS.md",
+  "sha256": "c450de9c2f6cd0c6cbf7e48b76690263d0f9ec54ffdf252241fb0c5618de6180",
+  "bytes": 957
+ },
+ {
+  "bundle": "e442-x-2026-11-27",
+  "seal": "OMEGA-000000628",
+  "file": "files/e442-x-2026-11-27/E442X_LIMITATIONS.md",
+  "sha256": "94dc5d1f4ef8f026b54d3141c76f09fed7c1e98e117b24c7235939c7c576b2d7",
+  "bytes": 588
+ },
+ {
+  "bundle": "e442n-audit-randomisation-2026-11-27",
+  "seal": "OMEGA-000000630",
+  "file": "files/e442n-audit-randomisation-2026-11-27/E442N_LIMITATIONS.md",
+  "sha256": "039ff16c8cde0632880ce85805a9214861ed350907d109cd2da29045cde68388",
+  "bytes": 898
+ },
+ {
+  "bundle": "e443m-measurement-gate-2026-11-27",
+  "seal": "OMEGA-000000631",
+  "file": "files/e443m-measurement-gate-2026-11-27/E443-M_LIMITATIONS.md",
+  "sha256": "487f36b3590f92e1e98a78c5823baed98fa1bd72d6f53319d975a832747fe6c1",
+  "bytes": 549
+ },
+ {
+  "bundle": "e444n-audit-independence-2026-11-27",
+  "seal": "OMEGA-000000632",
+  "file": "files/e444n-audit-independence-2026-11-27/E444N_LIMITATIONS.md",
+  "sha256": "3d394945b6f73841eabe660facb923e71c74eb9a1e8023800de5fa3acc9c5874",
+  "bytes": 791
+ },
+ {
+  "bundle": "e444r-batch-audit-2026-11-27",
+  "seal": "OMEGA-000000635",
+  "file": "files/e444r-batch-audit-2026-11-27/E444R_LIMITATIONS.md",
+  "sha256": "06e93d4dd060fbc3cd06938fb870d1f6dfc6ac2f739a324046ad5a31beaee7c6",
+  "bytes": 811
+ },
+ {
+  "bundle": "e445m-capability-gate-2026-11-27",
+  "seal": "OMEGA-000000636",
+  "file": "files/e445m-capability-gate-2026-11-27/E445-M_LIMITATIONS.md",
+  "sha256": "944061bd025645dfea9df50045d012d539bc7a55bde4ab995451e47729d74de5",
+  "bytes": 522
+ },
+ {
+  "bundle": "e446n-live-sealed-retrieval-2026-11-27",
+  "seal": "OMEGA-000000657",
+  "file": "files/e446n-live-sealed-retrieval-2026-11-27/E446N_LIMITATIONS.md",
+  "sha256": "4e4d02ffaca952bc29a5a18f5def4662b7b2d3026f46d4c83ad2c5a5142bde12",
+  "bytes": 1057
+ },
+ {
+  "bundle": "e446q-replication-audit-arc-2026-11-27",
+  "seal": "OMEGA-000000659",
+  "file": "files/e446q-replication-audit-arc-2026-11-27/RPL4_LIMITATIONS.md",
+  "sha256": "c1279dfca5ca7d71168976531155a3a60efbdfaa454da2b9ca076f65a04aecbd",
+  "bytes": 661
+ },
+ {
+  "bundle": "e447-r-2026-11-27",
+  "seal": "OMEGA-000000660",
+  "file": "files/e447-r-2026-11-27/E447R_LIMITATIONS.md",
+  "sha256": "e57cbede6432120a940dbaffdf108c2597410a93228df54cde447f459b32f391",
+  "bytes": 504
+ },
+ {
+  "bundle": "e448n-receipt-not-reexecution-2026-11-27",
+  "seal": "OMEGA-000000677",
+  "file": "files/e448n-receipt-not-reexecution-2026-11-27/E448N_LIMITATIONS.md",
+  "sha256": "68e6f2a9cbda05bf110cae10920692e43c664634d85fc099775f8480dc7699a8",
+  "bytes": 808
+ },
+ {
+  "bundle": "e449q-reviewer-kit-sweep-2026-11-27",
+  "seal": "OMEGA-000000683",
+  "file": "files/e449q-reviewer-kit-sweep-2026-11-27/RPL5_LIMITATIONS.md",
+  "sha256": "06aace12ac724e26801e61b10be1bcc7ee5bb3daea59dc4cd6971801479e4e68",
+  "bytes": 405
+ },
+ {
+  "bundle": "e450m-selection-ledger-2026-11-27",
+  "seal": "OMEGA-000000682",
+  "file": "files/e450m-selection-ledger-2026-11-27/SEL1_LIMITATIONS.md",
+  "sha256": "4e65302f913720c1009c9728a759bfb3081b4c84087383df0e6594f79401a1fe",
+  "bytes": 460
+ },
+ {
+  "bundle": "e450n-correlated-belief-2026-11-27",
+  "seal": "OMEGA-000000681",
+  "file": "files/e450n-correlated-belief-2026-11-27/E450N_LIMITATIONS.md",
+  "sha256": "807322ce5e8fa6e74c11c32240426b198f8035d529b5a033ace7c41a5c4f497e",
+  "bytes": 796
+ },
+ {
+  "bundle": "e452m-surface-convergence-2026-11-27",
+  "seal": "OMEGA-000000686",
+  "file": "files/e452m-surface-convergence-2026-11-27/SURFSEL_LIMITATIONS.md",
+  "sha256": "e3f3cd3a8ee38eda12424b6999ab546151e5929b4d9a523e311c600318e0d4b2",
+  "bytes": 457
+ },
+ {
+  "bundle": "e452n-colony-vote-receipt-2026-11-27",
+  "seal": "OMEGA-000000687",
+  "file": "files/e452n-colony-vote-receipt-2026-11-27/E452N_LIMITATIONS.md",
+  "sha256": "f1b1af805ddf1ea95be9f8781a22fc60de9642b692d1cce39e469a8deeb1f67f",
+  "bytes": 664
+ },
+ {
+  "bundle": "e454n-vote-action-binding-2026-11-27",
+  "seal": "OMEGA-000000705",
+  "file": "files/e454n-vote-action-binding-2026-11-27/E454N_LIMITATIONS.md",
+  "sha256": "9e3e8e420c1507294f8da62d868780658eb6f0f2e46e50d4726949d5a9215a64",
+  "bytes": 972
+ },
+ {
+  "bundle": "e455m-derivational-repair-2026-11-27",
+  "seal": "OMEGA-000000723",
+  "file": "files/e455m-derivational-repair-2026-11-27/E455M_LIMITATIONS.md",
+  "sha256": "ee3ab2d24ceb9c7573eb7375a31482388a7695648e478559afa718ae7230a89c",
+  "bytes": 1036
+ },
+ {
+  "bundle": "e455r-stopping-rule-2026-11-28",
+  "seal": "OMEGA-000000724",
+  "file": "files/e455r-stopping-rule-2026-11-28/E455R_LIMITATIONS.md",
+  "sha256": "7f26b3753d101a19a61ec9a66b907435e72972206c00c1318000a2795e06ca4d",
+  "bytes": 1046
+ },
+ {
+  "bundle": "e456s-organism-scheduler-2026-11-28",
+  "seal": "OMEGA-000000726",
+  "file": "files/e456s-organism-scheduler-2026-11-28/OSCH_LIMITATIONS.md",
+  "sha256": "76a399c07675aa9322599988a094fef9bcc14f18e523de655accc8a9fd6b3233",
+  "bytes": 958
+ },
+ {
+  "bundle": "e457c-skill-card-2026-11-28",
+  "seal": "OMEGA-000000729",
+  "file": "files/e457c-skill-card-2026-11-28/E457C_LIMITATIONS.md",
+  "sha256": "3290f9ce86f7de6f6d15ea5195585f4b032489d0783b9323c51c3e5e3a2529d1",
+  "bytes": 811
+ },
+ {
+  "bundle": "e457m-scope-certified-repair-2026-11-28",
+  "seal": "OMEGA-000000765",
+  "file": "files/e457m-scope-certified-repair-2026-11-28/E457M_LIMITATIONS.md",
+  "sha256": "9a67a2c64af207a60177f77444b0b6b91ca51f4edf3280fc386a95fed0486e95",
+  "bytes": 902
+ },
+ {
+  "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+  "seal": "OMEGA-000000767",
+  "file": "files/e458-xfr-abstraction-transfer-2026-11-28/XFR_LIMITATIONS.md",
+  "sha256": "612bb63019a6e1652139efdc8494e9ad3b37a2090c3b1b87c66e745bb1475ff6",
+  "bytes": 968
+ },
+ {
+  "bundle": "e458p-cause-set-2026-11-28",
+  "seal": "OMEGA-000000763",
+  "file": "files/e458p-cause-set-2026-11-28/E458P_LIMITATIONS.md",
+  "sha256": "06e625bcbe6cf42c9888fe1f90053b973147d28bfb576a11c7d97a6fa038dab4",
+  "bytes": 803
+ },
+ {
+  "bundle": "e459c-contrast-set-2026-11-28",
+  "seal": "OMEGA-000000770",
+  "file": "files/e459c-contrast-set-2026-11-28/E459C_LIMITATIONS.md",
+  "sha256": "2e432a604234621b4de63738ca3f9bf915ec4afd15ff0db3a6b752c5d44e7ee1",
+  "bytes": 740
+ },
+ {
+  "bundle": "e459m-nonstationary-routing-2026-11-28",
+  "seal": "OMEGA-000000776",
+  "file": "files/e459m-nonstationary-routing-2026-11-28/E459M_LIMITATIONS.md",
+  "sha256": "d9ab1759af7ad4d54c74a1f0e982404049cd551adbb015f7522d277dea398782",
+  "bytes": 835
+ },
+ {
+  "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+  "seal": "OMEGA-000000775",
+  "file": "files/e460-aln-two-sided-alignment-2026-11-28/ALN_LIMITATIONS.md",
+  "sha256": "a368669f345c55bb9c46b6bf481d3d68e969e276cd3dc3fda388eb525c41043a",
+  "bytes": 1000
+ },
+ {
+  "bundle": "e460m-memory-conformance-2026-11-28",
+  "seal": "OMEGA-000000774",
+  "file": "files/e460m-memory-conformance-2026-11-28/E460M_LIMITATIONS.md",
+  "sha256": "d7b04735ea95a3dc8733bf97e3433621709c16329e7fb19d9e77ee76b9702636",
+  "bytes": 749
+ },
+ {
+  "bundle": "e461-credit-ledger-2026-11-28",
+  "seal": "OMEGA-000000778",
+  "file": "files/e461-credit-ledger-2026-11-28/E461C_LIMITATIONS.md",
+  "sha256": "03582ced3e79654869d51d51043103829532363e09be19ee2064221448a1ebb3",
+  "bytes": 865
+ },
+ {
+  "bundle": "e461-halo-hedged-alignment-2026-11-28",
+  "seal": "OMEGA-000000784",
+  "file": "files/e461-halo-hedged-alignment-2026-11-28/HALO_LIMITATIONS.md",
+  "sha256": "82af6ef69fc663c4ff824a9c4981943743bd8828863bc732e750d251a4cb1fd3",
+  "bytes": 1274
+ },
+ {
+  "bundle": "e461-osr-open-set-routing-2026-11-28",
+  "seal": "OMEGA-000000779",
+  "file": "files/e461-osr-open-set-routing-2026-11-28/OSR_LIMITATIONS.md",
+  "sha256": "8220d8fdec2bf16373b14bb884566b9f2c439fa5fafed669058d1ed30d77d485",
+  "bytes": 1531
+ },
+ {
+  "bundle": "e461m-budget-routing-2026-11-28",
+  "seal": "OMEGA-000000777",
+  "file": "files/e461m-budget-routing-2026-11-28/E461M_LIMITATIONS.md",
+  "sha256": "574912a7e446fae1407427c8f59834d51aa548bba55b69b15122dd1c6946e8fa",
+  "bytes": 950
+ },
+ {
+  "bundle": "e462-alpha-ledger-2026-11-28",
+  "seal": "OMEGA-000000781",
+  "file": "files/e462-alpha-ledger-2026-11-28/ABP_LIMITATIONS.md",
+  "sha256": "5cde277f3378b1ed8654889bceeb6e7ee873916df3aa628b1e07d0b97b6167ad",
+  "bytes": 994
+ },
+ {
+  "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+  "seal": "OMEGA-000000785",
+  "file": "files/e463-cdm-coverage-dividend-2026-11-28/CDM_LIMITATIONS.md",
+  "sha256": "202a3f50fb0115e46c55c9e30c8070928c0e9fe9a77876db71ef615476abc5e3",
+  "bytes": 1085
+ },
+ {
+  "bundle": "e463-discovery-ledger-2026-11-28",
+  "seal": "OMEGA-000000788",
+  "file": "files/e463-discovery-ledger-2026-11-28/DPL_LIMITATIONS.md",
+  "sha256": "fe03c60b9fca953d7362fe8cf00a065e164209b148eecf96ac0c2715efa4c2b6",
+  "bytes": 974
+ },
+ {
+  "bundle": "e463-selective-action-2026-11-28",
+  "seal": "OMEGA-000000787",
+  "file": "files/e463-selective-action-2026-11-28/E463S_LIMITATIONS.md",
+  "sha256": "a74c092234223eb442db038acdd9650bfc7957617dc0ae3a69133da3ed94a492",
+  "bytes": 852
+ },
+ {
+  "bundle": "e463-tct-team-contract-2026-11-28",
+  "seal": "OMEGA-000000786",
+  "file": "files/e463-tct-team-contract-2026-11-28/TCT_LIMITATIONS.md",
+  "sha256": "e7b33748cb038c8a414a68a96b44dd77096ca5c5502511ab6296d7ce74c01ad9",
+  "bytes": 1466
+ },
+ {
+  "bundle": "e464-evg-bounded-memory-2026-11-28",
+  "seal": "OMEGA-000000802",
+  "file": "files/e464-evg-bounded-memory-2026-11-28/EVG_LIMITATIONS.md",
+  "sha256": "e3faa812a80cc5a4174f288f5221bd2262ce63d96c6c2a7109c1578647caf63c",
+  "bytes": 1197
+ },
+ {
+  "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+  "seal": "OMEGA-000000792",
+  "file": "files/e464-hdo-handoff-dividend-2026-11-28/HDO_LIMITATIONS.md",
+  "sha256": "44ed81f1b3ac9c092d9c5914cd9dfcaebf5651903819366b4dc1bb53023c602c",
+  "bytes": 1065
+ },
+ {
+  "bundle": "e464-promotion-gate-2026-11-28",
+  "seal": "OMEGA-000000794",
+  "file": "files/e464-promotion-gate-2026-11-28/PGL_LIMITATIONS.md",
+  "sha256": "a8b4c395eb23122eafbfd9d3e40d69ab99ef2aa951cf073d38e65e3382da773b",
+  "bytes": 984
+ },
+ {
+  "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+  "seal": "OMEGA-000000795",
+  "file": "files/e464-tcl-team-contract-lease-2026-11-28/TCL_LIMITATIONS.md",
+  "sha256": "fc7ed4a9502b516047f35c37c67b93a94ef1f39cb9988b5c198c098ba9780e96",
+  "bytes": 1523
+ },
+ {
+  "bundle": "e464-truth-maintenance-2026-11-28",
+  "seal": "OMEGA-000000791",
+  "file": "files/e464-truth-maintenance-2026-11-28/E464T_LIMITATIONS.md",
+  "sha256": "1a2622d4d5316d1d04f10c2594538fa9360b4294f069d939da66c9542511b732",
+  "bytes": 835
+ },
+ {
+  "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+  "seal": "OMEGA-000000803",
+  "file": "files/e465-cfs-calibrated-forecast-2026-11-28/CFS_LIMITATIONS.md",
+  "sha256": "7a0de40fb1a1754a2aa87f9e8e8395cabc797bf4710448625cbe3e87aefc0029",
+  "bytes": 1581
+ },
+ {
+  "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+  "seal": "OMEGA-000000801",
+  "file": "files/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_LIMITATIONS.md",
+  "sha256": "c666134a1b2805eded3f716ed5a11a32c8f68c53f1f1d253f95ab0bf489cc517",
+  "bytes": 1513
+ },
+ {
+  "bundle": "e465-tse-test-set-escrow-2026-11-28",
+  "seal": "OMEGA-000000804",
+  "file": "files/e465-tse-test-set-escrow-2026-11-28/TSE_LIMITATIONS.md",
+  "sha256": "eb56fb264fdb99d78724cc2b97f5efd75fe9e7dd3b626ca892cf37f312b11c0e",
+  "bytes": 1512
+ },
+ {
+  "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+  "seal": "OMEGA-000000811",
+  "file": "files/e466-nfc-nonstationary-forecast-2026-11-28/NFC_LIMITATIONS.md",
+  "sha256": "cc71e538c02478940b228135c5ba368ba1b13c38dd64bc67c47f3d6b3eb97c90",
+  "bytes": 1266
+ },
+ {
+  "bundle": "e466-prc-experiment-contract-2026-11-28",
+  "seal": "OMEGA-000000805",
+  "file": "files/e466-prc-experiment-contract-2026-11-28/PRC_LIMITATIONS.md",
+  "sha256": "37ef340656c1d6402247d6d2ddd7eb108f47697c8bb57f3815236cc7f91f1768",
+  "bytes": 1129
+ },
+ {
+  "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+  "seal": "OMEGA-000000809",
+  "file": "files/e467-esr-escrow-lifecycle-2026-11-28/ESR_LIMITATIONS.md",
+  "sha256": "00b9a8c2022b8d8db5567be01791f21f4b12de905619db52fae73444197291b7",
+  "bytes": 1482
+ },
+ {
+  "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+  "seal": "OMEGA-000000810",
+  "file": "files/e467-rpl-reproduction-gate-2026-11-28/RPL_LIMITATIONS.md",
+  "sha256": "f755dfe575caebe8659256789583fa88584dd0e64734a8ba1008b21df42419b3",
+  "bytes": 1059
+ },
+ {
+  "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+  "seal": "OMEGA-000000812",
+  "file": "files/e468-evs-evaluation-commitment-2026-11-28/EVS_LIMITATIONS.md",
+  "sha256": "a7f311fb4e69ce39266428571aeac3fdd08a8742ed0ad42b7b113bd6c69e67fd",
+  "bytes": 982
+ },
+ {
+  "bundle": "e469-ebq-experiment-queue-2026-11-28",
+  "seal": "OMEGA-000000817",
+  "file": "files/e469-ebq-experiment-queue-2026-11-28/EBQ_LIMITATIONS.md",
+  "sha256": "229a4f06d5ab0ba1371612d1e0287a51195c0ed753bfba883576ccd16660721a",
+  "bytes": 742
+ },
+ {
+  "bundle": "e470-gma-assurance-certificate-2026-11-29",
+  "seal": "OMEGA-000000822",
+  "file": "files/e470-gma-assurance-certificate-2026-11-29/GMA_LIMITATIONS.md",
+  "sha256": "5899d36a0e8ae25e6ebaeac48f67d78ee4cda50f3962f4e26caed90c68297a21",
+  "bytes": 779
+ },
+ {
+  "bundle": "e472-gmx-certificate-succession-2026-11-29",
+  "seal": "OMEGA-000000832",
+  "file": "files/e472-gmx-certificate-succession-2026-11-29/GMX_LIMITATIONS.md",
+  "sha256": "72214283f3d609e871178eaa0df49c9dbc0b1d97ba36ae55bb56938b9e55020c",
+  "bytes": 508
+ },
+ {
+  "bundle": "e474-vbi-value-of-information-2026-11-29",
+  "seal": "OMEGA-000000839",
+  "file": "files/e474-vbi-value-of-information-2026-11-29/VBI_LIMITATIONS.md",
+  "sha256": "4a61478aa6bddac16122e3a8594b4575c69332049848c088334f118043b0cdfe",
+  "bytes": 772
+ },
+ {
+  "bundle": "e475-pvr-partial-verification-2026-11-29",
+  "seal": "OMEGA-000000844",
+  "file": "files/e475-pvr-partial-verification-2026-11-29/PVR_LIMITATIONS.md",
+  "sha256": "0e05e7d77c315e9ffa54d2d44eb7aae98cbd588312f1d82e684789308538cf00",
+  "bytes": 811
+ },
+ {
+  "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+  "seal": "OMEGA-000000902",
+  "file": "files/e476-ico-intelligence-compounding-2026-11-29/LIMITATIONS.md",
+  "sha256": "5dca0aa6e9f483d4811dc488ca785fa455c790ec2e1a4d0c4f93d1b61ae397b6",
+  "bytes": 739
+ },
+ {
+  "bundle": "e477-rsn-resolution-2026-11-29",
+  "seal": "OMEGA-000000907",
+  "file": "files/e477-rsn-resolution-2026-11-29/LIMITATIONS.md",
+  "sha256": "3ca24e8da55fae8778f9a69f561737da48f2b9ab77dd9038a69f7f5f7c47a2b6",
+  "bytes": 514
+ },
+ {
+  "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+  "seal": "OMEGA-000000912",
+  "file": "files/e478-srs-shift-robust-selection-2026-11-29/LIMITATIONS.md",
+  "sha256": "a5386fe8afde57575965954f58c704a6bdfcdcd9275c0d22face40413907f488",
+  "bytes": 496
+ },
+ {
+  "bundle": "e479-cdx-capability-dominance-2026-11-29",
+  "seal": "OMEGA-000000915",
+  "file": "files/e479-cdx-capability-dominance-2026-11-29/LIMITATIONS.md",
+  "sha256": "570c7ee05721ef0cf1b7f9edd4e32da43056ff8159525ed935e10269e6fce7a8",
+  "bytes": 448
+ },
+ {
+  "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+  "seal": "OMEGA-000001007",
+  "file": "files/e481-oel-open-ended-lineage-2026-11-30/OEL_LIMITATIONS.md",
+  "sha256": "76af80562c4731a5cc937d46d2339ac536b158c45b4bd8010a40b98c96f35fb5",
+  "bytes": 767
+ },
+ {
+  "bundle": "e482-oel-fresh-salt-2026-11-30",
+  "seal": "OMEGA-000001014",
+  "file": "files/e482-oel-fresh-salt-2026-11-30/OEL2_LIMITATIONS.md",
+  "sha256": "d3e653f39fd320a99ca788d3c9b98967e82b2479647fd3f731463a9d784de37b",
+  "bytes": 375
+ },
+ {
+  "bundle": "e483-oel-invented-macro-2026-11-30",
+  "seal": "OMEGA-000001019",
+  "file": "files/e483-oel-invented-macro-2026-11-30/OEL3_LIMITATIONS.md",
+  "sha256": "47b139514a06e620fbf0240cb11aa07daf87615b8fedffa97c7b796280b80559",
+  "bytes": 281
+ },
+ {
+  "bundle": "e484-oel-joint-identification-2026-11-30",
+  "seal": "OMEGA-000001023",
+  "file": "files/e484-oel-joint-identification-2026-11-30/OEL4_LIMITATIONS.md",
+  "sha256": "bf4163fe6f7d5dd863859dd2f977689c2a6de78662f813b575134b93616e63e3",
+  "bytes": 718
+ },
+ {
+  "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+  "seal": "OMEGA-000001486",
+  "file": "files/e485-pdi1-primitive-identification-2026-12-01/LIMITATIONS.md",
+  "sha256": "c790ac891f57ece17ba46ca1f467bbfe83c3b1b49ef1c0e201e885d4d0f98908",
+  "bytes": 694
+ },
+ {
+  "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+  "seal": "OMEGA-000001488",
+  "file": "files/e486-lev3-selection-fidelity-2026-12-01/LEV3_LIMITATIONS.md",
+  "sha256": "331c93e1eb8925ac115d9da80c6f9574c283a9b4fb796e482ef2632073e3a44f",
+  "bytes": 721
+ },
+ {
+  "bundle": "e487-rdx2-hard-family-2026-12-01",
+  "seal": "OMEGA-000001506",
+  "file": "files/e487-rdx2-hard-family-2026-12-01/LIMITATIONS.md",
+  "sha256": "7199acf6d381486bc95a1beca87361cf10d1d5a4874ea6fee695340d419d98cc",
+  "bytes": 584
+ },
+ {
+  "bundle": "e488-csp1-cost-selection-2026-12-01",
+  "seal": "OMEGA-000001513",
+  "file": "files/e488-csp1-cost-selection-2026-12-01/LIMITATIONS.md",
+  "sha256": "c23ef4ccc41085555e45815dcbcecbf1755fa0d32cd8e750ff938734b11b157c",
+  "bytes": 343
+ },
+ {
+  "bundle": "eg-docket-2026-11-30",
+  "seal": "OMEGA-000000983",
+  "file": "files/eg-docket-2026-11-30/LIMITATIONS.md",
+  "sha256": "b087879ccdba77eecb4473403e973351fd9cd4f458dbe05c474918ce9bffa195",
+  "bytes": 359
+ },
+ {
+  "bundle": "evd-evaluation-cache-2026-11-28",
+  "seal": "OMEGA-000000807",
+  "file": "files/evd-evaluation-cache-2026-11-28/EVD_LIMITATIONS.md",
+  "sha256": "dd30c108e29e6d75fb1aef8396cce0ead8db48494a3601262d34ebbac9355003",
+  "bytes": 1417
+ },
+ {
+  "bundle": "exs-experiment-set-2026-11-28",
+  "seal": "OMEGA-000000814",
+  "file": "files/exs-experiment-set-2026-11-28/EXS_LIMITATIONS.md",
+  "sha256": "bf899254a7788cbeffa3c229f81e7a07b6201c32e55cf04833aed8977325cac6",
+  "bytes": 1392
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "file": "files/fdc-forecast-docket-2026-11-29/FDC_LIMITATIONS.md",
+  "sha256": "40ee46ac86130bec391b0c7cc3d9e481213c9f3e0ebf7d77068910d4133598a0",
+  "bytes": 615
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "file": "files/fdc-forecast-docket-2026-11-29/cited/ada-adaptive-conformal-2026-11-29/ADA_LIMITATIONS.md",
+  "sha256": "586a7eed1af9a70ebd5e2d5544abb5a44596c90bcaadac3dcefaf54dbc2c53f3",
+  "bytes": 1020
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "file": "files/fdc-forecast-docket-2026-11-29/cited/cfi-conformal-forecast-2026-11-29/CFI_LIMITATIONS.md",
+  "sha256": "2c68d0dc593560b860c9d259665c7adc6ad2e3afdbc5378906a67d2e145f9144",
+  "bytes": 1100
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "file": "files/fdc-forecast-docket-2026-11-29/cited/e465-cfs-calibrated-forecast-2026-11-28/CFS_LIMITATIONS.md",
+  "sha256": "7a0de40fb1a1754a2aa87f9e8e8395cabc797bf4710448625cbe3e87aefc0029",
+  "bytes": 1581
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "file": "files/fdc-forecast-docket-2026-11-29/cited/e466-nfc-nonstationary-forecast-2026-11-28/NFC_LIMITATIONS.md",
+  "sha256": "cc71e538c02478940b228135c5ba368ba1b13c38dd64bc67c47f3d6b3eb97c90",
+  "bytes": 1266
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "file": "files/fdc-forecast-docket-2026-11-29/cited/rbc-robust-conformal-2026-11-29/RBC_LIMITATIONS.md",
+  "sha256": "fb7e9f3a88390f45f479bd2c06a36ef439aa31693fc8cec67c21bea44cf5dc5b",
+  "bytes": 928
+ },
+ {
+  "bundle": "fdy-open-world-foundry-2026-11-29",
+  "seal": "OMEGA-000000900",
+  "file": "files/fdy-open-world-foundry-2026-11-29/FDY_LIMITATIONS.md",
+  "sha256": "078721bca91b37de3263ee83e3c38e35c1ed0c135d06267081d0102ea0f21575",
+  "bytes": 1769
+ },
+ {
+  "bundle": "fmr-federated-memory-2026-11-27",
+  "seal": "OMEGA-000000709",
+  "file": "files/fmr-federated-memory-2026-11-27/FMR_LIMITATIONS.md",
+  "sha256": "4099e98e7a5f7c46dc7ee41ef9a712c8e0ebed336fa6da759888c64ac2fd6822",
+  "bytes": 969
+ },
+ {
+  "bundle": "gbd-global-registry-2026-11-28",
+  "seal": "OMEGA-000000835",
+  "file": "files/gbd-global-registry-2026-11-28/GBD_LIMITATIONS.md",
+  "sha256": "e55e9560ea6a44456fded50565026a663b005625f05983ef4016f4e42df33b02",
+  "bytes": 1308
+ },
+ {
+  "bundle": "genesis2-pure-rsi-2026-11-29",
+  "seal": "OMEGA-000000943",
+  "file": "files/genesis2-pure-rsi-2026-11-29/LIMITATIONS.md",
+  "sha256": "211f6ca8385c518935e10a2c36af24091712b7d90ed615f018c78fd58d2db39d",
+  "bytes": 1652
+ },
+ {
+  "bundle": "gfs-algebraic-improver-2026-12-01",
+  "seal": "OMEGA-000001350",
+  "file": "files/gfs-algebraic-improver-2026-12-01/LIMITATIONS.md",
+  "sha256": "60489579f28bbd24bb4b83202fd4149a273ff298d8412e784451a47e3e9ba2b7",
+  "bytes": 527
+ },
+ {
+  "bundle": "gtx-governed-transfer-2026-11-29",
+  "seal": "OMEGA-000000872",
+  "file": "files/gtx-governed-transfer-2026-11-29/GTX_LIMITATIONS.md",
+  "sha256": "63c9db90eae9040dfe0ab0d15f7fde319400ddf106ff6e3e8b77b955af30102e",
+  "bytes": 1148
+ },
+ {
+  "bundle": "hpx-operator-headroom-2026-11-30",
+  "seal": "OMEGA-000001036",
+  "file": "files/hpx-operator-headroom-2026-11-30/LIMITATIONS.md",
+  "sha256": "c77aabda58eba099c336ab9fdc5a14869c25d657a2bc18218d93229ead616c93",
+  "bytes": 483
+ },
+ {
+  "bundle": "ice-intelligence-compounding-2026-11-29",
+  "seal": "OMEGA-000000898",
+  "file": "files/ice-intelligence-compounding-2026-11-29/ICE_LIMITATIONS.md",
+  "sha256": "368cc7425313dd6dcbbeecc5bd6589de3fe02c41a0ccb7246ac4d13a7987dd15",
+  "bytes": 1336
+ },
+ {
+  "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
+  "seal": "OMEGA-000000906",
+  "file": "files/ice2-heterogeneous-portfolio-2026-11-29/ICE2_LIMITATIONS.md",
+  "sha256": "a2724a4433b817c2df72abdf7ef490d84190560ab43b03c8f4189684107d6cc1",
+  "bytes": 1392
+ },
+ {
+  "bundle": "ice3-three-paradigm-2026-11-29",
+  "seal": "OMEGA-000000913",
+  "file": "files/ice3-three-paradigm-2026-11-29/ICE3_LIMITATIONS.md",
+  "sha256": "61c7b7a13bcc9b826350c666493fb0e6c1e0e7ee7ce645ef5641dd3f37c7a60c",
+  "bytes": 441
+ },
+ {
+  "bundle": "ifi-intelligence-feeds-intelligence-2026-11-29",
+  "seal": "OMEGA-000000941",
+  "file": "files/ifi-intelligence-feeds-intelligence-2026-11-29/IFI_LIMITATIONS.md",
+  "sha256": "d9dde8e0ecbe15965939fe0ee1098945c70248e60d4e4bd746bbc16f28c2daaf",
+  "bytes": 2011
+ },
+ {
+  "bundle": "imb-input-manifest-2026-11-29",
+  "seal": "OMEGA-000000831",
+  "file": "files/imb-input-manifest-2026-11-29/IMB_LIMITATIONS.md",
+  "sha256": "1aaed0bba802f0970803018845aad3c56cabfa6782e9b8209643e1d3ef7d738a",
+  "bytes": 1125
+ },
+ {
+  "bundle": "iocp-intelligence-operations-2026-11-29",
+  "seal": "OMEGA-000000944",
+  "file": "files/iocp-intelligence-operations-2026-11-29/LIMITATIONS.md",
+  "sha256": "80962e2558379a49aa313db07dd0e9b6428551044f616e4f5d1147dd0d584f09",
+  "bytes": 1017
+ },
+ {
+  "bundle": "iocp2-benchmark-reproduction-2026-11-29",
+  "seal": "OMEGA-000000950",
+  "file": "files/iocp2-benchmark-reproduction-2026-11-29/LIMITATIONS.md",
+  "sha256": "de1cfeac6350422f1c6195d9ce667d2ece0d1dbb2e784d9df9f38794d6d42d8c",
+  "bytes": 421
+ },
+ {
+  "bundle": "iocp3-governed-campaign-2026-11-29",
+  "seal": "OMEGA-000000956",
+  "file": "files/iocp3-governed-campaign-2026-11-29/LIMITATIONS.md",
+  "sha256": "1218a54fbe01b53eda2e154a5f0d64408c0da9d5495292a8b2db2fa5dc3cb085",
+  "bytes": 437
+ },
+ {
+  "bundle": "iop-inheritance-organism-2026-11-29",
+  "seal": "OMEGA-000000924",
+  "file": "files/iop-inheritance-organism-2026-11-29/IOP_LIMITATIONS.md",
+  "sha256": "a322ba0870a2548d435ad0d4d2c848acc79c3c927e2c0e1b99569e13fbc68c94",
+  "bytes": 2301
+ },
+ {
+  "bundle": "iop2-meta-research-2026-11-29",
+  "seal": "OMEGA-000000931",
+  "file": "files/iop2-meta-research-2026-11-29/IOP2_LIMITATIONS.md",
+  "sha256": "c44ad0cf402db738b7b267582493141b2debd2d640933fbd5445f5122d7b721e",
+  "bytes": 1761
+ },
+ {
+  "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
+  "seal": "OMEGA-000001562",
+  "file": "files/k3-2-identifiability-breakthrough-2026-12-01/LIMITATIONS.md",
+  "sha256": "b3fb658b87c95abf961c564661d5f41061428a19e81cacde920574ba7437e593",
+  "bytes": 418
+ },
+ {
+  "bundle": "ksr1-real-code-repair-process-2026-12-01",
+  "seal": "OMEGA-000001575",
+  "file": "files/ksr1-real-code-repair-process-2026-12-01/LIMITATIONS.md",
+  "sha256": "b946554f855c7728bcec49d740c67b8c4634226158a44a44533f28e5e17de98e",
+  "bytes": 869
+ },
+ {
+  "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+  "seal": "OMEGA-000001576",
+  "file": "files/ksr2-keystone-supreme-rsi-evolution-2026-12-01/LIMITATIONS.md",
+  "sha256": "e3487f088f101ac28f4c94463a632b5ae0a1066183782e6d55046122ec6ec979",
+  "bytes": 715
+ },
+ {
+  "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+  "seal": "OMEGA-000001580",
+  "file": "files/ksr3-proofloop-falsework-keystone-rsi-2026-12-01/LIMITATIONS.md",
+  "sha256": "cb2b4de70a06548fd34982aea78f4d068e5af270867065c526a3880181f0da2d",
+  "bytes": 673
+ },
+ {
+  "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+  "seal": "OMEGA-000001581",
+  "file": "files/ksr4-live-llm-trinity-rsi-2026-12-01/LIMITATIONS.md",
+  "sha256": "23b83a341f27788b6945e1b01cf0c317f57959ffbe220ca768280e3f4f7f3852",
+  "bytes": 519
+ },
+ {
+  "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+  "seal": "OMEGA-000001584",
+  "file": "files/ksr5-witness-provenance-audit-2026-12-01/LIMITATIONS.md",
+  "sha256": "5fa14b78b039a252426e98610dbbbbc90ae8a73bbcdb93fcdf94d6de3bacced5",
+  "bytes": 1115
+ },
+ {
+  "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+  "seal": "OMEGA-000001585",
+  "file": "files/ksr5b-self-written-witnesses-2026-12-01/LIMITATIONS.md",
+  "sha256": "fc5ae8524be0af36d23b35a4713c4e9ef102a06ecf11265914381144591a8109",
+  "bytes": 729
+ },
+ {
+  "bundle": "ler1-level-e-replication-2026-12-01",
+  "seal": "OMEGA-000001534",
+  "file": "files/ler1-level-e-replication-2026-12-01/LIMITATIONS.md",
+  "sha256": "8004f1943e0ba749857ae0327b0ba41bd9d3b75b314d9d1db63076351d8c17b0",
+  "bytes": 1319
+ },
+ {
+  "bundle": "ler2-cost-of-discovery-2026-12-01",
+  "seal": "OMEGA-000001539",
+  "file": "files/ler2-cost-of-discovery-2026-12-01/LIMITATIONS.md",
+  "sha256": "a535753f48c4bce411b6a7b4bc6fdea41494342e0c7b968df0d48b51cf7dbe38",
+  "bytes": 687
+ },
+ {
+  "bundle": "ler3-level-e-docket-2026-12-01",
+  "seal": "OMEGA-000001548",
+  "file": "files/ler3-level-e-docket-2026-12-01/LIMITATIONS.md",
+  "sha256": "736b82fb7e27216d772c755ab80093427ab4bd5b123e5a266fbb4457cf122d05",
+  "bytes": 622
+ },
+ {
+  "bundle": "lev1-level-e-2026-11-29",
+  "seal": "OMEGA-000000973",
+  "file": "files/lev1-level-e-2026-11-29/LIMITATIONS.md",
+  "sha256": "5db08a4a50d6063116733f9f8d54a6247f2f3a623ca186b700c2c20124f2c604",
+  "bytes": 964
+ },
+ {
+  "bundle": "lev2-improver-improvement-2026-11-30",
+  "seal": "OMEGA-000000993",
+  "file": "files/lev2-improver-improvement-2026-11-30/LEV2_LIMITATIONS.md",
+  "sha256": "eff58d3b237cbdbc9969e6b792a1f9b0697287566bad0484ecc3bcb0359d88cf",
+  "bytes": 1152
+ },
+ {
+  "bundle": "leve-evaluation-repair-compounding-2026-12-01",
+  "seal": "OMEGA-000001484",
+  "file": "files/leve-evaluation-repair-compounding-2026-12-01/LIMITATIONS.md",
+  "sha256": "e31ceb9e97cea6d8437696103fae26385da80d79152c6b48750a49dc232550cd",
+  "bytes": 336
+ },
+ {
+  "bundle": "leve2-six-generations-2026-12-01",
+  "seal": "OMEGA-000001508",
+  "file": "files/leve2-six-generations-2026-12-01/LIMITATIONS.md",
+  "sha256": "e22482f23f25c03ca65c2d7e99ea7d4705b38787b4b940674141a15625c95a5b",
+  "bytes": 503
+ },
+ {
+  "bundle": "level-e-omega-2-multigen-2026-12-01",
+  "seal": "OMEGA-000001565",
+  "file": "files/level-e-omega-2-multigen-2026-12-01/LIMITATIONS.md",
+  "sha256": "9ac26514a0915966f6f260a8cdfca2a5a29f038471ce2a63af5e9d80b2bfb4b5",
+  "bytes": 359
+ },
+ {
+  "bundle": "level-e-omega-recursive-research-2026-12-01",
+  "seal": "OMEGA-000001564",
+  "file": "files/level-e-omega-recursive-research-2026-12-01/LIMITATIONS.md",
+  "sha256": "e88a7fc0db8e9ce99055a374b75842490bea455596b6c3815318c6e794ae45c3",
+  "bytes": 640
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/ler1-level-e-replication-2026-12-01/LIMITATIONS.md",
+  "sha256": "8004f1943e0ba749857ae0327b0ba41bd9d3b75b314d9d1db63076351d8c17b0",
+  "bytes": 1319
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/ler2-cost-of-discovery-2026-12-01/LIMITATIONS.md",
+  "sha256": "a535753f48c4bce411b6a7b4bc6fdea41494342e0c7b968df0d48b51cf7dbe38",
+  "bytes": 687
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/levx-powered-level-e-2026-12-01/LIMITATIONS.md",
+  "sha256": "be737d2e7efa41489a8d1acf29fbe8efc053dceb6ba0db57e87ca29c06ee480f",
+  "bytes": 1200
+ },
+ {
+  "bundle": "level-e-supreme-6g-12lin-2026-12-01",
+  "seal": "OMEGA-000001550",
+  "file": "files/level-e-supreme-6g-12lin-2026-12-01/LIMITATIONS.md",
+  "sha256": "dd8110f2f23cf8941b70e0493b1c31624ebe51cdbd2c248c98bdc77361f8861e",
+  "bytes": 592
+ },
+ {
+  "bundle": "level-e-supreme-6g-v2-exp-space-2026-12-01",
+  "seal": "OMEGA-000001579",
+  "file": "files/level-e-supreme-6g-v2-exp-space-2026-12-01/LIMITATIONS.md",
+  "sha256": "4c11a139bb95efab2529032da65868998facb1202e4f70c3a6f723a3ebcb770c",
+  "bytes": 464
+ },
+ {
+  "bundle": "level-e3-meta-improvement-2026-12-01",
+  "seal": "OMEGA-000001487",
+  "file": "files/level-e3-meta-improvement-2026-12-01/LIMITATIONS.md",
+  "sha256": "68bfc16a56b9539346a0da43b5b8192491fa33a22ac4580faabb851f77688474",
+  "bytes": 496
+ },
+ {
+  "bundle": "level-e4-heterogeneous-2026-12-01",
+  "seal": "OMEGA-000001496",
+  "file": "files/level-e4-heterogeneous-2026-12-01/LIMITATIONS.md",
+  "sha256": "45b5251a2ea4a80d46c5fd7715f5f3cb20443567559cd7bc6d0f6e07de73679a",
+  "bytes": 464
+ },
+ {
+  "bundle": "level-e6-evidence-curve-2026-12-01",
+  "seal": "OMEGA-000001509",
+  "file": "files/level-e6-evidence-curve-2026-12-01/LIMITATIONS.md",
+  "sha256": "b92a55e497b680659951f831ba8b6ff6ef6f0ca58ed79c77cb1bff57c3a2cef0",
+  "bytes": 307
+ },
+ {
+  "bundle": "levx-powered-level-e-2026-12-01",
+  "seal": "OMEGA-000001538",
+  "file": "files/levx-powered-level-e-2026-12-01/LIMITATIONS.md",
+  "sha256": "be737d2e7efa41489a8d1acf29fbe8efc053dceb6ba0db57e87ca29c06ee480f",
+  "bytes": 1200
+ },
+ {
+  "bundle": "lex-lineage-exchange-2026-11-29",
+  "seal": "OMEGA-000000952",
+  "file": "files/lex-lineage-exchange-2026-11-29/LEX_LIMITATIONS.md",
+  "sha256": "668c6462dd4406cac3ddfb747153008c4d046ac0ee2e9ce0a01b41af2691ccec",
+  "bytes": 979
+ },
+ {
+  "bundle": "lex1-recursive-process-2026-12-01",
+  "seal": "OMEGA-000001533",
+  "file": "files/lex1-recursive-process-2026-12-01/LEX1_LIMITATIONS.md",
+  "sha256": "0bce06318f29794408937792463e3f7ba4eaf4ba97032fdd78ec687f62c353de",
+  "bytes": 279
+ },
+ {
+  "bundle": "lex2-induced-divergence-2026-11-29",
+  "seal": "OMEGA-000000958",
+  "file": "files/lex2-induced-divergence-2026-11-29/LEX2_LIMITATIONS.md",
+  "sha256": "8391bf8052470f2154ca19fc53f03aa61b205707b68973d61f354aba4a182548",
+  "bytes": 682
+ },
+ {
+  "bundle": "lex3-fidelity-falsification-2026-12-01",
+  "seal": "OMEGA-000001574",
+  "file": "files/lex3-fidelity-falsification-2026-12-01/LIMITATIONS.md",
+  "sha256": "f37789291a8cb11839f1cf060ac42df4c7f411f6fb92b95cbb9775db31893606",
+  "bytes": 423
+ },
+ {
+  "bundle": "lrl-lineage-relay-2026-12-01",
+  "seal": "OMEGA-000001365",
+  "file": "files/lrl-lineage-relay-2026-12-01/LIMITATIONS.md",
+  "sha256": "8778a38f3225fe31b9aaa7d81beb37401efd3a300b2347de0a2bf2a2a7c1bd2a",
+  "bytes": 451
+ },
+ {
+  "bundle": "lse-registry-lease-2026-11-28",
+  "seal": "OMEGA-000000852",
+  "file": "files/lse-registry-lease-2026-11-28/LSE_LIMITATIONS.md",
+  "sha256": "a364d81577e5cfe25259df82f3ff67f2c8a479aa85ed9b4719c4f30ea20cd51e",
+  "bytes": 1164
+ },
+ {
+  "bundle": "lve7-nonfixed-level-e-2026-12-01",
+  "seal": "OMEGA-000001507",
+  "file": "files/lve7-nonfixed-level-e-2026-12-01/LIMITATIONS.md",
+  "sha256": "7aa9762db9360cf16bb2dd68e66a2ae04d059a619b103f4fa6d8bec846cf1f57",
+  "bytes": 469
+ },
+ {
+  "bundle": "lve8-grammar-level-e-2026-12-01",
+  "seal": "OMEGA-000001511",
+  "file": "files/lve8-grammar-level-e-2026-12-01/LIMITATIONS.md",
+  "sha256": "1491f8e67bd673089e1401d861be80244242f1f0498dc2c843c1535d8d7ebbc3",
+  "bytes": 492
+ },
+ {
+  "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
+  "seal": "OMEGA-000001556",
+  "file": "files/mal-2-auto-mechanism-discovery-2026-12-01/LIMITATIONS.md",
+  "sha256": "4d6b3923814862455ce5cd362781f864452f28183b4ecd238342b4413cc1ccc9",
+  "bytes": 364
+ },
+ {
+  "bundle": "mal-mechanism-library-2026-12-01",
+  "seal": "OMEGA-000001345",
+  "file": "files/mal-mechanism-library-2026-12-01/LIMITATIONS.md",
+  "sha256": "a4a0ddd39ee91b86640bc7e639fc9cbf8ccdc5958941ccbba67d052edb766e2c",
+  "bytes": 494
+ },
+ {
+  "bundle": "man-trial-manifest-2026-11-29",
+  "seal": "OMEGA-000000823",
+  "file": "files/man-trial-manifest-2026-11-29/MAN_LIMITATIONS.md",
+  "sha256": "eb6ebfb1c98ee23f14b7955aed3d7da456f7b316aff93cb066e39d9bd9ba7c4b",
+  "bytes": 1180
+ },
+ {
+  "bundle": "mec1-mechanism-class-2026-11-29",
+  "seal": "OMEGA-000000905",
+  "file": "files/mec1-mechanism-class-2026-11-29/MEC1_LIMITATIONS.md",
+  "sha256": "8914ca2720532b5850390bbbf833da6baba6e44a8c86a797b27e51c716d24d01",
+  "bytes": 807
+ },
+ {
+  "bundle": "meta-meta-recursive-improvement-2026-11-29",
+  "seal": "OMEGA-000000937",
+  "file": "files/meta-meta-recursive-improvement-2026-11-29/META_LIMITATIONS.md",
+  "sha256": "68a970a5817488f8e38cdb7b2b12d9eac056905164da89ff247b5eae52abf134",
+  "bytes": 1693
+ },
+ {
+  "bundle": "mgt-materiality-gate-2026-12-01",
+  "seal": "OMEGA-000001333",
+  "file": "files/mgt-materiality-gate-2026-12-01/LIMITATIONS.md",
+  "sha256": "6d0de8acc585529c94101118e8d8baa452db808c985b86b49c5ffee1d51cdf1b",
+  "bytes": 575
+ },
+ {
+  "bundle": "mod1-model-primitive-invention-2026-11-29",
+  "seal": "OMEGA-000000982",
+  "file": "files/mod1-model-primitive-invention-2026-11-29/LIMITATIONS.md",
+  "sha256": "9a36428bc59e07d5a6ec137ee69e991ea6cc95127cc1c886c7e30de52b7c40ec",
+  "bytes": 951
+ },
+ {
+  "bundle": "mod1b-heldout-family-2026-11-29",
+  "seal": "OMEGA-000000979",
+  "file": "files/mod1b-heldout-family-2026-11-29/LIMITATIONS.md",
+  "sha256": "c478d60bf7fe3533b7c6df05e9b781a3313ff474bda99885dd80fe433f07c5a1",
+  "bytes": 312
+ },
+ {
+  "bundle": "mod1c-heldout-family-hint-2026-11-29",
+  "seal": "OMEGA-000000981",
+  "file": "files/mod1c-heldout-family-hint-2026-11-29/LIMITATIONS.md",
+  "sha256": "c478d60bf7fe3533b7c6df05e9b781a3313ff474bda99885dd80fe433f07c5a1",
+  "bytes": 312
+ },
+ {
+  "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001567",
+  "file": "files/model-rsi-1-real-llm-discovery-2026-12-01/LIMITATIONS.md",
+  "sha256": "02980d54800531adc42addc96edbca08d0cd8a495cc59ee778a48c9c2a6d1ca8",
+  "bytes": 439
+ },
+ {
+  "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001568",
+  "file": "files/model-rsi-1b-real-llm-discovery-2026-12-01/LIMITATIONS.md",
+  "sha256": "955939c53f2819851805efca414ec15d484079e5b5cce7b063ad31575afcc4f1",
+  "bytes": 385
+ },
+ {
+  "bundle": "mth1-methodology-selection-2026-11-29",
+  "seal": "OMEGA-000000959",
+  "file": "files/mth1-methodology-selection-2026-11-29/LIMITATIONS.md",
+  "sha256": "c72e8fb05d1ac18d89109c2f0f0201169e25c9d5af59570936b354325c19ba5b",
+  "bytes": 339
+ },
+ {
+  "bundle": "mth2-corrected-equal-budget-2026-11-29",
+  "seal": "OMEGA-000000963",
+  "file": "files/mth2-corrected-equal-budget-2026-11-29/LIMITATIONS.md",
+  "sha256": "d4ea8b2a198eaf38f68353e916db557f9bd293954d098363ae9cc3914b9f0cec",
+  "bytes": 352
+ },
+ {
+  "bundle": "oec-open-ended-composition-2026-11-29",
+  "seal": "OMEGA-000000897",
+  "file": "files/oec-open-ended-composition-2026-11-29/OEC_LIMITATIONS.md",
+  "sha256": "087433680ce78b2c3651c69bc9acf98febd1396721964473859f0e2e52b27fbd",
+  "bytes": 1676
+ },
+ {
+  "bundle": "oec2-top-k-composition-2026-11-29",
+  "seal": "OMEGA-000000899",
+  "file": "files/oec2-top-k-composition-2026-11-29/OEC2_LIMITATIONS.md",
+  "sha256": "3034c419747e844464231264cda5692a963204b7a19d30650b092d50d8c9c467",
+  "bytes": 1100
+ },
+ {
+  "bundle": "oid-organism-integrity-2026-11-28",
+  "seal": "OMEGA-000000769",
+  "file": "files/oid-organism-integrity-2026-11-28/OID_LIMITATIONS.md",
+  "sha256": "0cb2bd5fc474f7452da7b05f94a02a3ab36da0e1d4ff10f0363752e1e572849f",
+  "bytes": 302
+ },
+ {
+  "bundle": "org1-cognitive-organism-2026-11-29",
+  "seal": "OMEGA-000000930",
+  "file": "files/org1-cognitive-organism-2026-11-29/LIMITATIONS.md",
+  "sha256": "6a2933cdbaa8f54ec8c1cf629da74d63dac263828852058bff17e84f726a6261",
+  "bytes": 1344
+ },
+ {
+  "bundle": "p3-transfer-matrix-2026-11-29",
+  "seal": "OMEGA-000000953",
+  "file": "files/p3-transfer-matrix-2026-11-29/LIMITATIONS.md",
+  "sha256": "5fc9c1241adf6ccd72429fdbb3bee872d67521b240452f34e7b57009c5385c29",
+  "bytes": 385
+ },
+ {
+  "bundle": "p4-paired-selection-2026-11-29",
+  "seal": "OMEGA-000000955",
+  "file": "files/p4-paired-selection-2026-11-29/LIMITATIONS.md",
+  "sha256": "9b006bb784103a353cebb3a9f7490625a4088c97044e24ae2372fb669b9483e6",
+  "bytes": 412
+ },
+ {
+  "bundle": "p5-paired-meta-selection-2026-11-29",
+  "seal": "OMEGA-000000957",
+  "file": "files/p5-paired-meta-selection-2026-11-29/LIMITATIONS.md",
+  "sha256": "7e59bb3c4fbdb67429c93024f9be2327687217e9ef2728ac54833f4f3bcee677",
+  "bytes": 347
+ },
+ {
+  "bundle": "p6-substrate-transfer-2026-11-29",
+  "seal": "OMEGA-000000960",
+  "file": "files/p6-substrate-transfer-2026-11-29/LIMITATIONS.md",
+  "sha256": "819f90fccebcc13832da395a21924b4c8855cbeb7f9f651082b605d9d14e4550",
+  "bytes": 437
+ },
+ {
+  "bundle": "p7-substrate-powered-2026-11-29",
+  "seal": "OMEGA-000000962",
+  "file": "files/p7-substrate-powered-2026-11-29/LIMITATIONS.md",
+  "sha256": "2d15ab6f15e20150b1fd5ef80fe12478ca285fddcf7d11d650c9b81fc031fc92",
+  "bytes": 371
+ },
+ {
+  "bundle": "pad-pareto-admission-2026-11-29",
+  "seal": "OMEGA-000000909",
+  "file": "files/pad-pareto-admission-2026-11-29/PAD_LIMITATIONS.md",
+  "sha256": "a19cc0f5a92e4d3a68b0063543ef5d6485bef22242717fd434407ce735df7734",
+  "bytes": 953
+ },
+ {
+  "bundle": "pcg-proxy-constraint-2026-11-28",
+  "seal": "OMEGA-000000830",
+  "file": "files/pcg-proxy-constraint-2026-11-28/PCG_LIMITATIONS.md",
+  "sha256": "605cc07cb88f30c01d1bbb47e946a0e9f4508aa935f2f118c18e76cf77f51836",
+  "bytes": 833
+ },
+ {
+  "bundle": "pds-portfolio-ceiling-2026-11-29",
+  "seal": "OMEGA-000000918",
+  "file": "files/pds-portfolio-ceiling-2026-11-29/PDS_LIMITATIONS.md",
+  "sha256": "e465791ee7560e910899825a1bcd9a7546c19e7d282709ebd20e012c7974518f",
+  "bytes": 819
+ },
+ {
+  "bundle": "pps-poisoned-pilot-2026-11-30",
+  "seal": "OMEGA-000001253",
+  "file": "files/pps-poisoned-pilot-2026-11-30/LIMITATIONS.md",
+  "sha256": "fbe7f2f11b7777f3a87a2e812715d8897ccd38ce362b2ac4a71b8d5357dbd801",
+  "bytes": 343
+ },
+ {
+  "bundle": "pri-priority-anchor-2026-11-29",
+  "seal": "OMEGA-000000841",
+  "file": "files/pri-priority-anchor-2026-11-29/PRI_LIMITATIONS.md",
+  "sha256": "a91866d4665a72ae881c493134f0b45fea6660f31c3b5283bb8017ab37eec89a",
+  "bytes": 883
+ },
+ {
+  "bundle": "prm-provenance-market-2026-11-28",
+  "seal": "OMEGA-000000824",
+  "file": "files/prm-provenance-market-2026-11-28/PRM_LIMITATIONS.md",
+  "sha256": "98a2eda3804f2b11802efbc7ff20d19e73813fe92b770f70f1bfbfb09f3b106b",
+  "bytes": 1563
+ },
+ {
+  "bundle": "prs-pure-rsi-genesis-2026-11-29",
+  "seal": "OMEGA-000000947",
+  "file": "files/prs-pure-rsi-genesis-2026-11-29/PRS_LIMITATIONS.md",
+  "sha256": "96005dee855539c60f350e1df236b8a64bb0e682c15912e3a6af66696e901550",
+  "bytes": 1430
+ },
+ {
+  "bundle": "prsi-portfolio-2026-11-27",
+  "seal": "OMEGA-000000587",
+  "file": "files/prsi-portfolio-2026-11-27/PRSI_LIMITATIONS.md",
+  "sha256": "c5889c6b59723a5339e97ae624b942ab5cafb669b8428af43384218729efc5c6",
+  "bytes": 835
+ },
+ {
+  "bundle": "pwr-block-budget-2026-11-30",
+  "seal": "OMEGA-000001069",
+  "file": "files/pwr-block-budget-2026-11-30/LIMITATIONS.md",
+  "sha256": "91336bc9ce4fd0813dd9a7f3daf8c8c1d8228d9b0afb23988bbd387681c169b0",
+  "bytes": 512
+ },
+ {
+  "bundle": "qrg-quorum-registry-2026-11-28",
+  "seal": "OMEGA-000000847",
+  "file": "files/qrg-quorum-registry-2026-11-28/QRG_LIMITATIONS.md",
+  "sha256": "786d27c21f0f4f862a144576526273c86d9c6eeac94cf147487b780a0c0d555d",
+  "bytes": 1215
+ },
+ {
+  "bundle": "quorum-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000581",
+  "file": "files/quorum-memory-rsi-2026-11-27/QMR_LIMITATIONS.md",
+  "sha256": "a2e9f9c01f4385564cf62014101f1def6900e7ee03b20bc4458179fbacb7ccab",
+  "bytes": 806
+ },
+ {
+  "bundle": "rbc-robust-conformal-2026-11-29",
+  "seal": "OMEGA-000000829",
+  "file": "files/rbc-robust-conformal-2026-11-29/RBC_LIMITATIONS.md",
+  "sha256": "fb7e9f3a88390f45f479bd2c06a36ef439aa31693fc8cec67c21bea44cf5dc5b",
+  "bytes": 928
+ },
+ {
+  "bundle": "rbl-repeated-block-2026-11-30",
+  "seal": "OMEGA-000001257",
+  "file": "files/rbl-repeated-block-2026-11-30/LIMITATIONS.md",
+  "sha256": "a726e725b385e30bfe7291d920c4bb8b27d62d4098f7066692fe4f3e775cfe28",
+  "bytes": 372
+ },
+ {
+  "bundle": "rca-rsi-failure-2026-12-01",
+  "seal": "OMEGA-000001560",
+  "file": "files/rca-rsi-failure-2026-12-01/LIMITATIONS.md",
+  "sha256": "b278b658b2614026ba40aa05f12af4b334a8d574ebaec81893cc6ab9187f3f23",
+  "bytes": 312
+ },
+ {
+  "bundle": "rcp-run-passport-2026-11-28",
+  "seal": "OMEGA-000000833",
+  "file": "files/rcp-run-passport-2026-11-28/RCP_LIMITATIONS.md",
+  "sha256": "4eea55b0abdd490d401343171faf31f73bfacb835e67453c4dedd972f5f99e63",
+  "bytes": 1262
+ },
+ {
+  "bundle": "rdl-depth-ladder-2026-12-01",
+  "seal": "OMEGA-000001338",
+  "file": "files/rdl-depth-ladder-2026-12-01/LIMITATIONS.md",
+  "sha256": "bce0f647bfd78b88478f85472e2b68425efd885a1f0e2fae910fc3ddc23ce47c",
+  "bytes": 536
+ },
+ {
+  "bundle": "real-memory-multi-agent-2026-11-29",
+  "seal": "OMEGA-000000865",
+  "file": "files/real-memory-multi-agent-2026-11-29/RMA_LIMITATIONS.md",
+  "sha256": "3e24b23ed0ffd4199a390ac51aedf017c652ed49f7eecf3a4078dd3716557fe3",
+  "bytes": 955
+ },
+ {
+  "bundle": "real-precision-repair-2026-11-29",
+  "seal": "OMEGA-000000863",
+  "file": "files/real-precision-repair-2026-11-29/RSP_LIMITATIONS.md",
+  "sha256": "b85a136b2e85f2aa2cd32598e513741ff3233d6463e63bc7c809a9c2085adc3c",
+  "bytes": 969
+ },
+ {
+  "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+  "seal": "OMEGA-000000854",
+  "file": "files/real-workload-sklearn-secret-scan-2026-11-29/REAL_LIMITATIONS.md",
+  "sha256": "5b14c3f64abdf81348fe7d1b62757065eb195f356a621129b4dcbb3c3b469c14",
+  "bytes": 790
+ },
+ {
+  "bundle": "reg-denominator-2026-11-28",
+  "seal": "OMEGA-000000816",
+  "file": "files/reg-denominator-2026-11-28/REG_LIMITATIONS.md",
+  "sha256": "80e948cdccb9e68a08412d1221d31aed3b508007bcc4f8ae9010edcf5428ded8",
+  "bytes": 1374
+ },
+ {
+  "bundle": "review-packet-cladder-lev2-2026-11-30",
+  "seal": "OMEGA-000001005",
+  "file": "files/review-packet-cladder-lev2-2026-11-30/cladder_full/LIMITATIONS.md",
+  "sha256": "7782f375366bb5ac84d39f6b61daf1e8cde08d73c5ea78e855fd5f63f1980ac0",
+  "bytes": 979
+ },
+ {
+  "bundle": "review-packet-cladder-lev2-2026-11-30",
+  "seal": "OMEGA-000001005",
+  "file": "files/review-packet-cladder-lev2-2026-11-30/lev2/LEV2_LIMITATIONS.md",
+  "sha256": "eff58d3b237cbdbc9969e6b792a1f9b0697287566bad0484ecc3bcb0359d88cf",
+  "bytes": 1152
+ },
+ {
+  "bundle": "rfl-retrieval-flood-2026-11-28",
+  "seal": "OMEGA-000000821",
+  "file": "files/rfl-retrieval-flood-2026-11-28/RFL_LIMITATIONS.md",
+  "sha256": "a58dcc0c9ba0d9c3f30f2f23b6451b413efbb47867933f0a766d918e1a427dd9",
+  "bytes": 1034
+ },
+ {
+  "bundle": "rhv-review-value-2026-11-29",
+  "seal": "OMEGA-000000853",
+  "file": "files/rhv-review-value-2026-11-29/RHV_LIMITATIONS.md",
+  "sha256": "d0f03a4c790aa9d8b684661c2b7480002521e3d45bc0fb68186bbc3be894912f",
+  "bytes": 1225
+ },
+ {
+  "bundle": "rl2d-powered-rep2-2026-12-01",
+  "seal": "OMEGA-000001483",
+  "file": "files/rl2d-powered-rep2-2026-12-01/LIMITATIONS.md",
+  "sha256": "b23d72902f3c6002cad9f02fcb3e3d2ba1dee2cc5822550dd4f7fee11be4f44b",
+  "bytes": 850
+ },
+ {
+  "bundle": "rl2d-powered-replication-2026-12-01",
+  "seal": "OMEGA-000001377",
+  "file": "files/rl2d-powered-replication-2026-12-01/LIMITATIONS.md",
+  "sha256": "24a356ac818002529f66428484cc7c74c07581bb602c4a1cbfa9ca1d2ada0547",
+  "bytes": 460
+ },
+ {
+  "bundle": "rsd-rsi-decidability-2026-11-30",
+  "seal": "OMEGA-000000995",
+  "file": "files/rsd-rsi-decidability-2026-11-30/LIMITATIONS.md",
+  "sha256": "1c7cfb02509e0e3bcedd55cf66830e6eb91fd5c2a9183ad8e0a55011aba0ee51",
+  "bytes": 1038
+ },
+ {
+  "bundle": "rsi-depth-100-2026-12-01",
+  "seal": "OMEGA-000001336",
+  "file": "files/rsi-depth-100-2026-12-01/LIMITATIONS.md",
+  "sha256": "90fd9567eeca331c32ba3f0db51b9a334e2429a816c70938bf18decd99ba18bc",
+  "bytes": 526
+ },
+ {
+  "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+  "seal": "OMEGA-000001578",
+  "file": "files/rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01/LIMITATIONS.md",
+  "sha256": "78e4d76cf642305c7dc9ae1f9b41bbdcb877ef2baeea8e6f94a5c6d240a544f7",
+  "bytes": 343
+ },
+ {
+  "bundle": "rsi-gen-phase2-2026-12-01",
+  "seal": "OMEGA-000001348",
+  "file": "files/rsi-gen-phase2-2026-12-01/LIMITATIONS.md",
+  "sha256": "30d5ec0fbe88a63655f2648765f92fc82040fd9f0173f0caa029b4817624e799",
+  "bytes": 493
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/csp-confirm-to-decide-contrast-2026-11-30/LIMITATIONS.md",
+  "sha256": "43bd0ee72417b6e071f3d66c9c34299c1681fafdebd6513e222da395853b4b8b",
+  "bytes": 271
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/csp2-protocol-replication-2026-11-30/LIMITATIONS.md",
+  "sha256": "ea62df5e860f6d7a6ad6b39ddcec54611971110a0fee63540101e3281b489d33",
+  "bytes": 218
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/csp3-sesoi-boundary-2026-11-30/LIMITATIONS.md",
+  "sha256": "ea62df5e860f6d7a6ad6b39ddcec54611971110a0fee63540101e3281b489d33",
+  "bytes": 218
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/pps-poisoned-pilot-2026-11-30/LIMITATIONS.md",
+  "sha256": "fbe7f2f11b7777f3a87a2e812715d8897ccd38ce362b2ac4a71b8d5357dbd801",
+  "bytes": 343
+ },
+ {
+  "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
+  "seal": "OMEGA-000001555",
+  "file": "files/rsi-rungs-2b-validated-rungs-2026-12-01/LIMITATIONS.md",
+  "sha256": "c9ec0e5c33bdd2f6a35ee0eff68b7d26e9541601122de05f6db006dd4ef744f5",
+  "bytes": 298
+ },
+ {
+  "bundle": "rsi-rungs-sixth-2026-11-30",
+  "seal": "OMEGA-000001318",
+  "file": "files/rsi-rungs-sixth-2026-11-30/LIMITATIONS.md",
+  "sha256": "5e9982e19b8d1715075cd9a777925a343c34ddff8b9280b621789a7830e31297",
+  "bytes": 487
+ },
+ {
+  "bundle": "rtr-waste-router-2026-11-30",
+  "seal": "OMEGA-000001033",
+  "file": "files/rtr-waste-router-2026-11-30/LIMITATIONS.md",
+  "sha256": "714657db645387547a62c8a829288d532574680e32407aca94a55c8c836750f3",
+  "bytes": 563
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "file": "files/rvp-reviewer-packet-2026-11-29/fdc/FDC_LIMITATIONS.md",
+  "sha256": "40ee46ac86130bec391b0c7cc3d9e481213c9f3e0ebf7d77068910d4133598a0",
+  "bytes": 615
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "file": "files/rvp-reviewer-packet-2026-11-29/fdc/cited/ada-adaptive-conformal-2026-11-29/ADA_LIMITATIONS.md",
+  "sha256": "586a7eed1af9a70ebd5e2d5544abb5a44596c90bcaadac3dcefaf54dbc2c53f3",
+  "bytes": 1020
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "file": "files/rvp-reviewer-packet-2026-11-29/fdc/cited/cfi-conformal-forecast-2026-11-29/CFI_LIMITATIONS.md",
+  "sha256": "2c68d0dc593560b860c9d259665c7adc6ad2e3afdbc5378906a67d2e145f9144",
+  "bytes": 1100
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "file": "files/rvp-reviewer-packet-2026-11-29/fdc/cited/e465-cfs-calibrated-forecast-2026-11-28/CFS_LIMITATIONS.md",
+  "sha256": "7a0de40fb1a1754a2aa87f9e8e8395cabc797bf4710448625cbe3e87aefc0029",
+  "bytes": 1581
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "file": "files/rvp-reviewer-packet-2026-11-29/fdc/cited/e466-nfc-nonstationary-forecast-2026-11-28/NFC_LIMITATIONS.md",
+  "sha256": "cc71e538c02478940b228135c5ba368ba1b13c38dd64bc67c47f3d6b3eb97c90",
+  "bytes": 1266
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "file": "files/rvp-reviewer-packet-2026-11-29/fdc/cited/rbc-robust-conformal-2026-11-29/RBC_LIMITATIONS.md",
+  "sha256": "fb7e9f3a88390f45f479bd2c06a36ef439aa31693fc8cec67c21bea44cf5dc5b",
+  "bytes": 928
+ },
+ {
+  "bundle": "rwm-real-workload-2026-11-29",
+  "seal": "OMEGA-000000862",
+  "file": "files/rwm-real-workload-2026-11-29/RWM_LIMITATIONS.md",
+  "sha256": "dc92f41e899db062e3206811ed28f93684067bb8fe7d95660bc284dd5e782a66",
+  "bytes": 1283
+ },
+ {
+  "bundle": "rwt-1-real-world-transfer-2026-12-01",
+  "seal": "OMEGA-000001566",
+  "file": "files/rwt-1-real-world-transfer-2026-12-01/LIMITATIONS.md",
+  "sha256": "c5a280f56f8e35f6b0176106711ce5312e68fc5641a1b5fb866e051a40b14301",
+  "bytes": 492
+ },
+ {
+  "bundle": "samp1-sample-frontier-2026-11-29",
+  "seal": "OMEGA-000000920",
+  "file": "files/samp1-sample-frontier-2026-11-29/SAMP1_LIMITATIONS.md",
+  "sha256": "16b53e793417144bb8a23858284b160cdae0aad16dbe6f5bf62f658eeeec2bff",
+  "bytes": 791
+ },
+ {
+  "bundle": "sap-standing-approval-2026-11-29",
+  "seal": "OMEGA-000000849",
+  "file": "files/sap-standing-approval-2026-11-29/SAP_LIMITATIONS.md",
+  "sha256": "e3b7684985e5976878532747cb993cafa235771023c827f01f8ec01a944949ff",
+  "bytes": 1326
+ },
+ {
+  "bundle": "sel1-selection-resolution-2026-11-29",
+  "seal": "OMEGA-000000901",
+  "file": "files/sel1-selection-resolution-2026-11-29/SEL1_LIMITATIONS.md",
+  "sha256": "c062acffdc23620cee62fa1503828c4f70f0a8f95bf863ca9e3c256c5306f076",
+  "bytes": 844
+ },
+ {
+  "bundle": "sel2-replication-2026-11-29",
+  "seal": "OMEGA-000000908",
+  "file": "files/sel2-replication-2026-11-29/SEL2_LIMITATIONS.md",
+  "sha256": "cfe436787c08520b8235152d60540acbd4a8078f056d155c6c93f2cc81e6f624",
+  "bytes": 582
+ },
+ {
+  "bundle": "shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000557",
+  "file": "files/shared-memory-rsi-2026-11-27/SMR_LIMITATIONS.md",
+  "sha256": "31fa9b9f378c5a23f0d1f9173e19e7d421eb661f1c4c37f1f248a84dd198bf69",
+  "bytes": 1621
+ },
+ {
+  "bundle": "shared-memory-rsi-borrow-2026-11-27",
+  "seal": "OMEGA-000000568",
+  "file": "files/shared-memory-rsi-borrow-2026-11-27/SMRB_LIMITATIONS.md",
+  "sha256": "8f98e0266a4d27ffb7c155bde651f3a2c0457ad1150f80e341946fe05ce8e517",
+  "bytes": 641
+ },
+ {
+  "bundle": "sia-1-adaptive-allocation-2026-11-30",
+  "seal": "OMEGA-000001001",
+  "file": "files/sia-1-adaptive-allocation-2026-11-30/LIMITATIONS.md",
+  "sha256": "eb4cce83fd18dec6472ea2adac9bc04130120ac1d4b330f971f32ca0e9dc0a57",
+  "bytes": 873
+ },
+ {
+  "bundle": "sia-cr-certify-retire-2026-11-30",
+  "seal": "OMEGA-000001251",
+  "file": "files/sia-cr-certify-retire-2026-11-30/LIMITATIONS.md",
+  "sha256": "001ffcb74c9c7c8cd6721341aeff50b4e51405a4a839619a0987d418dbabb912",
+  "bytes": 397
+ },
+ {
+  "bundle": "sia12m-pilot-audit-2026-11-30",
+  "seal": "OMEGA-000001183",
+  "file": "files/sia12m-pilot-audit-2026-11-30/LIMITATIONS.md",
+  "sha256": "9da1905b817dd2239d380de08b8b9001b4741cc8b0f9958e20e6022ad188c069",
+  "bytes": 545
+ },
+ {
+  "bundle": "sia2-sparse-discovery-2026-11-30",
+  "seal": "OMEGA-000001004",
+  "file": "files/sia2-sparse-discovery-2026-11-30/LIMITATIONS.md",
+  "sha256": "12a08209312015f582c4538e8c3496800020332cccd8246854548c9a20b41eb2",
+  "bytes": 367
+ },
+ {
+  "bundle": "sia3-discovery-cost-2026-11-30",
+  "seal": "OMEGA-000001009",
+  "file": "files/sia3-discovery-cost-2026-11-30/LIMITATIONS.md",
+  "sha256": "e9d7115453120742baf20d0a2f50f15aee82194664e92c5a70041a9759d98127",
+  "bytes": 206
+ },
+ {
+  "bundle": "sia4-regime-transfer-2026-11-30",
+  "seal": "OMEGA-000001016",
+  "file": "files/sia4-regime-transfer-2026-11-30/LIMITATIONS.md",
+  "sha256": "e8602e50ee4d5f0500b58f2169cc5414fb798df8671cf18ed08bd202c6a8bf2f",
+  "bytes": 173
+ },
+ {
+  "bundle": "sia5-adaptive-discovery-2026-11-30",
+  "seal": "OMEGA-000001025",
+  "file": "files/sia5-adaptive-discovery-2026-11-30/LIMITATIONS.md",
+  "sha256": "d94363aaf20338c97be2d95789dba7baf4041b98c5f10b1991751c4b8e327e52",
+  "bytes": 454
+ },
+ {
+  "bundle": "sia6-heterogeneous-loading-2026-11-30",
+  "seal": "OMEGA-000001026",
+  "file": "files/sia6-heterogeneous-loading-2026-11-30/LIMITATIONS.md",
+  "sha256": "41466aa4600dd7d02d718ecea1915fd9c367756ffa3092f730392bb3ba17e464",
+  "bytes": 352
+ },
+ {
+  "bundle": "sia7-covariate-meta-2026-11-30",
+  "seal": "OMEGA-000001028",
+  "file": "files/sia7-covariate-meta-2026-11-30/LIMITATIONS.md",
+  "sha256": "4bc2c81c27c387a4bf7f70f0f916f39b8f189c2169e1b18ab4c44d07b97c3b94",
+  "bytes": 675
+ },
+ {
+  "bundle": "sia7c-contrast-shock-2026-11-30",
+  "seal": "OMEGA-000001032",
+  "file": "files/sia7c-contrast-shock-2026-11-30/LIMITATIONS.md",
+  "sha256": "2b4e0a2d00001b7e4726c66e3b17f33c3ddb58bc0a61c50cbd953b0c01b5acd2",
+  "bytes": 495
+ },
+ {
+  "bundle": "sia7f-multifactor-2026-11-30",
+  "seal": "OMEGA-000001030",
+  "file": "files/sia7f-multifactor-2026-11-30/LIMITATIONS.md",
+  "sha256": "54cbbb253ad061e5bad70873a47a718ae3b7f429195fcb8fc5c47d858a81218e",
+  "bytes": 655
+ },
+ {
+  "bundle": "sia8c-sparse-contrast-2026-11-30",
+  "seal": "OMEGA-000001037",
+  "file": "files/sia8c-sparse-contrast-2026-11-30/LIMITATIONS.md",
+  "sha256": "3eeb8a17762fd690b89fdc7a8f23b0e6c0b29d79d292fa190dd31ff1ff50eead",
+  "bytes": 413
+ },
+ {
+  "bundle": "sia8f-stopped-multifactor-2026-11-30",
+  "seal": "OMEGA-000001038",
+  "file": "files/sia8f-stopped-multifactor-2026-11-30/LIMITATIONS.md",
+  "sha256": "90e628adf2fec5fda67528996bb4323bad277da38fdec4c7464a8308fa366658",
+  "bytes": 405
+ },
+ {
+  "bundle": "sib-provenance-vote-2026-11-28",
+  "seal": "OMEGA-000000808",
+  "file": "files/sib-provenance-vote-2026-11-28/SIB_LIMITATIONS.md",
+  "sha256": "707d3eb4b63f49e2ea282948b3045f9995835cb54e37a8e3e01d287dcb306306",
+  "bytes": 1650
+ },
+ {
+  "bundle": "smf-frontier-law-2026-11-27",
+  "seal": "OMEGA-000000580",
+  "file": "files/smf-frontier-law-2026-11-27/SMF_LIMITATIONS.md",
+  "sha256": "912d59944f40b8422e4c828cd25d173b65ec5623e9e303bb47bea3d72a19264b",
+  "bytes": 1545
+ },
+ {
+  "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+  "seal": "OMEGA-000001561",
+  "file": "files/sml-2-superorganism-loop-efficiency-2026-12-01/LIMITATIONS.md",
+  "sha256": "0f79080849530c2afea1770af9f869a1e1f6af06beee6c3d177bf6c1af1c3e7c",
+  "bytes": 435
+ },
+ {
+  "bundle": "sml-superorganism-loop-2026-11-30",
+  "seal": "OMEGA-000001339",
+  "file": "files/sml-superorganism-loop-2026-11-30/LIMITATIONS.md",
+  "sha256": "b7fcf8e7a7834d78b1158122ff155c3c22c39d0fa329d7561ba20511fea2b509",
+  "bytes": 618
+ },
+ {
+  "bundle": "soo-self-originating-2026-11-29",
+  "seal": "OMEGA-000000896",
+  "file": "files/soo-self-originating-2026-11-29/SOO_LIMITATIONS.md",
+  "sha256": "62a5d339c1629d33648a9316a823582f7d1d21001f54f9f7de3c4ed4b8f09363",
+  "bytes": 1688
+ },
+ {
+  "bundle": "synth-synthesized-operator-2026-11-29",
+  "seal": "OMEGA-000000949",
+  "file": "files/synth-synthesized-operator-2026-11-29/LIMITATIONS.md",
+  "sha256": "ac2ef6bc535c5b2de938b0a22a9210a4621e83f40ff38b09b28171939175434d",
+  "bytes": 1343
+ },
+ {
+  "bundle": "synth2-inheritance-budget-2026-11-29",
+  "seal": "OMEGA-000000968",
+  "file": "files/synth2-inheritance-budget-2026-11-29/LIMITATIONS.md",
+  "sha256": "68b58158bb38f949d6bb433b5fb65bd19b904d04ba50f009aab9905ba40d284f",
+  "bytes": 764
+ },
+ {
+  "bundle": "trb-tiebreak-capture-2026-11-28",
+  "seal": "OMEGA-000000819",
+  "file": "files/trb-tiebreak-capture-2026-11-28/TRB_LIMITATIONS.md",
+  "sha256": "e3ac8d8ceac449fe13a26a5d36178dcc109fa42f71c6f16fbfa2eef429907d73",
+  "bytes": 1147
+ },
+ {
+  "bundle": "trg-triage-2026-11-29",
+  "seal": "OMEGA-000000866",
+  "file": "files/trg-triage-2026-11-29/TRG_LIMITATIONS.md",
+  "sha256": "538cfd427ab3d5034bf7703153e9794a49f32258457e08c9b76a54f511b54616",
+  "bytes": 1082
+ },
+ {
+  "bundle": "vista-1-search-prior-2026-12-01",
+  "seal": "OMEGA-000001526",
+  "file": "files/vista-1-search-prior-2026-12-01/LIMITATIONS.md",
+  "sha256": "ddb10b90c3bc144eca83e96f0e17d40af6441e9e451d7617d33db8522f514fbb",
+  "bytes": 580
+ },
+ {
+  "bundle": "vwt-value-weight-2026-11-29",
+  "seal": "OMEGA-000000836",
+  "file": "files/vwt-value-weight-2026-11-29/VWT_LIMITATIONS.md",
+  "sha256": "224882890c8a5bdcecf2af7b4b1f938596a91d0649a0d25f9765642ec751222b",
+  "bytes": 1078
+ },
+ {
+  "bundle": "xgr-grammar-extension-2026-11-29",
+  "seal": "OMEGA-000000961",
+  "file": "files/xgr-grammar-extension-2026-11-29/XGR_LIMITATIONS.md",
+  "sha256": "e7e5bcce95d76ea24ea4a705d351561913f48589d485b0a0dbf777a9f0d7488b",
+  "bytes": 884
+ },
+ {
+  "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+  "seal": "OMEGA-000001031",
+  "file": "files/xlt-cross-lineage-transfer-2026-11-30/LIMITATIONS.md",
+  "sha256": "0843594a6b4c8f0456758a7539e714d67e73806800874f539a542d0c824ae572",
+  "bytes": 522
+ }
+]
